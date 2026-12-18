@@ -43,7 +43,7 @@ Les citations des cours viennent de transcriptions automatiques : la grammaire e
 - Les sections du livre sur les corrections optiques (« Same-sized Look », « Bone Effect », « Overshoot », « Balancing ») et « Rule or No Rule? ». Elles sont au milieu des chapitres 1 et 3, après la coupure de l'aperçu. Aucune source libre ne les donne.
 - La page brute de l'article Adobe : le contrôle automatique de ma session a refusé sa copie d'archive.org, je n'ai pas contourné.
 - Les vidéos des cours elles-mêmes : je n'ai que le texte, pas l'image.
-- Instagram et Behance. Je n'ai donc vu aucune de ses esquisses sur calque.
+- Instagram et Behance. De ses esquisses sur calque, je n'ai vu qu'une image, petite : la vignette d'un cours, reprise dans la vidéo de revue.
 - Les aperçus Google Books et Amazon : la recherche Google Books a échoué (quota dépassé), et je n'ai pas essayé Amazon.
 - Les pages de chaque image sur Dribbble (descriptions, dates). Je ne connais que les titres.
 - Je n'ai trouvé aucun cours Domestika, ni aucune conférence filmée où il parle.
@@ -81,7 +81,7 @@ Puis il dessine, parce que l'idée ne précède pas le dessin : « It rarely hap
 
 Il demande du temps sans interruption : « turn off your phones », et « prepare for two three hours of sketching » ([cours 1][sk1]).
 
-**Ce que j'ai vu.** Je n'ai vu aucune de ses esquisses. L'image la plus proche d'un état de travail est [nude grid][nude] : une figure assise, tracée d'un trait noir épais et ouvert, avec les lignes de construction encore visibles autour.
+**Ce que j'ai vu.** Sur Dribbble, l'image la plus proche d'un état de travail est [nude grid][nude] : une figure assise, tracée d'un trait noir épais et ouvert, avec les lignes de construction encore visibles autour.
 
 **Traduction (interprétation de l'agent).**
 
@@ -96,7 +96,9 @@ Il demande du temps sans interruption : « turn off your phones », et « prepar
 
 L'essentiel se fait sur le papier. Il conseille de pousser l'esquisse au maximum avant l'ordinateur, et estime alors le signe fait à 70 % ([cours 1][sk1]). Il dit avoir « reintroduced paper and pencil » à une époque où on ne le faisait plus ([Design Institute][di]).
 
-**Ce que j'ai vu.** [Before afters 1][ba] montre deux logos repris. Pour Magti (2019), une boucle au trait fin devient un nœud épais et compact. Pour Old Tbilisi (2023), un T orné d'arcades, avec un médaillon à rosace au pied, devient un T simple dont les deux creux sont deux bouteilles. Dans les deux cas, la reprise garde l'idée et enlève de la matière.
+**Ce que j'ai vu.** La vignette du cours sur le nombre d'or, visible vers 7:24 dans la [vidéo de revue][review], montre un calque posé sur une photo de bouledogue, avec quatre ou cinq esquisses du même chien l'une sous l'autre.
+
+[Before afters 1][ba] montre deux logos repris. Pour Magti (2019), une boucle au trait fin devient un nœud épais et compact. Pour Old Tbilisi (2023), un T orné d'arcades, avec un médaillon à rosace au pied, devient un T simple dont les deux creux sont deux bouteilles. Dans les deux cas, la reprise garde l'idée et enlève de la matière.
 
 **Traduction (interprétation de l'agent).**
 
@@ -249,7 +251,7 @@ J'avais jugé cette vidéo sur sa chaîne et sa description. C'était trop court
 | 6:12 | Avis des élèves : 89 % disent que le cours a répondu à leurs attentes ou les a dépassées, dont 48 % « exceeded ». Puis un classement : clarté 164, exemples utiles 150, leçons organisées 133, étapes concrètes 126, qualité image et son 122, enseignant engageant 99 | Page du cours, d'après la vidéo. Je n'ai pas vérifié ces chiffres |
 | 6:48 | « Made for three kinds of people », et à qui le déconseiller : ceux qui n'ont jamais ouvert Illustrator | Avis de la chaîne |
 | 7:12 | « Design first. Then the grid. » Sketch, spiral, cut, join, refine | Synthèse de la chaîne |
-| 7:24 | Le verdict, avec la vignette du cours : **une photo d'une main qui dessine un bouledogue au crayon sur une feuille**, et deux versions du logo fini, l'une noire, l'autre noire et orange | **Seule image du cours** |
+| 7:24 | Le verdict, avec la vignette du cours. **Une photo : une main tient un crayon au-dessus d'un calque posé sur la photo imprimée d'un bouledogue. Sur le calque, quatre ou cinq petits bouledogues esquissés l'un sous l'autre, le dernier ombré.** À gauche, le logo fini deux fois : en noir sous sa grille de cercles et de carrés en traits bleus fins, puis en noir, pêche et crème | **Seule image du cours** |
 | 7:42 | « Sketch the idea… let the spiral finish it. » Puis l'appel à cliquer sur le lien | Habillage, lien d'affiliation |
 
 **Ce que la vidéo apprend de plus que les transcriptions.**
@@ -257,9 +259,10 @@ J'avais jugé cette vidéo sur sa chaîne et sa description. C'était trop court
 - **L'ordre des gestes, d'un coup d'œil.** Silhouette, cercles, spirale par-dessus, découpe en quarts et en demis, jonction des arcs, puis moins de points. Les transcriptions le disent en vingt minutes de phrases hachées ; les schémas le montrent en trois.
 - **La proportion du cours.** Sept minutes de théorie pour trente-sept de pratique sur un seul dessin, et la finition comme leçon la plus longue. Cela dit où il met son temps : à finir, pas à expliquer.
 - **L'accueil.** Les élèves louent d'abord la clarté. Je n'avais pas ces chiffres.
-- **Le vrai bouledogue.** Sur la vignette, le logo fini est un chien trapu, debout, au contour noir épais, avec une tête détaillée. Il ne ressemble pas à la silhouette lisse que la chaîne dessine. Les schémas simplifient donc plus que lui.
+- **Une vraie esquisse, enfin.** La vignette (7:24) est la seule image où l'on voit sa main. Elle confirme ce que disent les cours : le calque posé sur une photo, et plusieurs essais du même animal côte à côte sur la même feuille, de petite taille. C'est l'image du principe 3, « simplifier passe après passe ». J'ai agrandi cette image pour la lire ; elle reste petite et floue.
+- **Le vrai bouledogue.** Sur la même vignette, le logo fini est un chien trapu, debout, fait d'un trait noir très épais, avec une tête détaillée. Il ne ressemble pas à la silhouette lisse que la chaîne dessine. Les schémas simplifient plus que lui.
 
-**Ce qu'elle n'apprend pas.** Rien sur son trait, son calque, ses vrais exemples, sa façon de corriger une courbe. Elle illustre des phrases, elle ne montre pas un homme qui travaille. Tout ce qu'elle affirme se trouve dans les transcriptions, et je n'y ai relevé aucune erreur. Une réserve sur son titre d'ouverture : « The secret is a golden grid » dit plus que lui, qui juge le nombre d'or « not necessary » ([Logo Geek][lg]).
+**Ce qu'elle n'apprend pas.** Hors de cette vignette, rien sur son trait, son calque, ses vrais exemples, sa façon de corriger une courbe. Elle illustre des phrases, elle ne montre pas un homme qui travaille. Tout ce qu'elle affirme se trouve dans les transcriptions, et je n'y ai relevé aucune erreur. Une réserve sur son titre d'ouverture : « The secret is a golden grid » dit plus que lui, qui juge le nombre d'or « not necessary » ([Logo Geek][lg]).
 
 **Mon jugement corrigé.** C'est un bon résumé visuel d'un cours, fait en série, avec un lien d'affiliation déclaré en description. Il vaut ses huit minutes pour voir la suite des étapes. Son verdict (« worth 44 minutes », « get it free ») est celui d'un vendeur et ne doit pas peser.
 
@@ -282,7 +285,7 @@ Ces points viennent de George Bokhua. Le rapprochement avec le cap est de moi.
 - **Les cours sont lus, pas vus.** Les transcriptions sont automatiques, avec des fautes et des mots manquants. Une leçon manque.
 - **Les cours et le premier entretien sont anciens.** Ils semblent antérieurs au livre de 2022 ; je n'ai pas la date des cours. Le second entretien date de 2024 et va dans le même sens, mais il est court.
 - **Les citations Adobe** n'ont pas été contrôlées sur la page brute.
-- **Les images** ont été vues en petit, sans leurs descriptions. Seize images sur des centaines, et aucune esquisse.
+- **Les images** ont été vues en petit, sans leurs descriptions. Seize images sur des centaines, et une seule esquisse, vue dans la vidéo de revue.
 - **Les traductions sont des analogies.** Passer du logo à la note est un saut. Rien ne prouve qu'un principe de dessin fasse une bonne règle d'écriture.
 
 ## Questions nouvelles pour la carte
