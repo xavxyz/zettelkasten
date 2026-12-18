@@ -115,9 +115,9 @@ La différence : chez George Bokhua, la même personne fait le volume et le tri,
 
 ### À prototyper
 
-Xavier a dit que le volume était à prototyper. Trois essais possibles, du plus simple au plus lourd :
+Xavier a dit que le volume était à prototyper, et qu'il ne se mesure pas. Trois essais possibles, du plus simple au plus lourd :
 
-1. **Compter le regard, pas la fabrique.** Sur une semaine, noter combien de brouillons l'agent produit et combien de minutes Xavier passe à lire. C'est ce second chiffre qui dit si le cap tient.
+1. **Juger au goût, sans compteur.** Xavier a décidé que le volume ne se mesure pas : il s'en remet à son goût. L'essai le plus simple est donc de laisser l'agent produire, et de voir après une semaine si la lecture lui pèse.
 2. **Un tri avant lui.** Pour un même sujet, l'agent écrit cinq versions d'une note, un second agent en retient une ou deux. Xavier juge si celles qu'il reçoit sont meilleures qu'un seul premier jet.
 3. **Réagir à la chose réelle.** Pour une question encore ouverte de la carte, fabriquer trois petites boîtes de notes différentes au lieu d'en discuter, et voir laquelle Xavier garde.
 
