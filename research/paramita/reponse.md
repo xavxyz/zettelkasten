@@ -1,14 +1,15 @@
 # Adhiṭṭhāna : travailler simplement, proprement, calmement
 
-Réponse au ticket [#17](https://github.com/xavxyz/zettelkasten/issues/17), 18 décembre 2026.
+Réponse au ticket [#17](https://github.com/xavxyz/zettelkasten/issues/17), 18 décembre 2026, révisée le même jour.
 
 ## Conclusion
 
-**Décision de Xavier :** le mot pour « l'intention » est **adhiṭṭhāna**, la résolution. Ici : la résolution de travailler simplement, proprement et calmement.
+**Décisions de Xavier.** Le mot pour « l'intention » est **adhiṭṭhāna**, la résolution : travailler simplement, proprement et calmement. Avec elle, il garde **viriya** (l'énergie), **mettā** (la bonté) et **muditā** (la joie pour autrui). Kataññutā, la gratitude, est bonne à connaître mais n'est pas retenue.
 
-Le mot est bien choisi : c'est l'une des dix pāramī, et un texte l'emploie pour accorder l'effort au calme. Mais les sources lui donnent aussi un sens plus dur, une résolution qui ne plie pas, jusqu'au sacrifice de sa vie. Il faut donc garder le « calmement » avec le mot : sans lui, adhiṭṭhāna peut justifier les douze heures autant que les éviter.
-
-La nuit des agents peut porter les essais. Elle ne porte pas la patience : celle-ci reste à celui qui relance, attend et relit.
+- **Adhiṭṭhāna** convient, à condition de garder le « calmement » : dans les sources, elle va aussi jusqu'au sacrifice de sa vie, et peut justifier les douze heures autant que les éviter.
+- **Mettā envers soi** a sa place dans la tradition, mais commencer par soi vient du commentaire, pas des suttas lus. Elle va à des êtres, pas à une note : on est bon envers celui qui écrit.
+- **Suññatā** dit que la note n'est ni moi ni à moi. Cela aide à la jeter sans se blesser. Cela ne dit pas qu'elle est sans importance.
+- La nuit des agents peut porter les essais, pas la patience : celle-ci reste à celui qui relance, attend et relit.
 
 Dans ce document, **Sources** rapporte les textes. **Interprétation** est de l'agent, et Xavier peut la jeter. Aucune de ces sources ne parle de notes ni d'agents.
 
@@ -18,9 +19,9 @@ Dans ce document, **Sources** rapporte les textes. **Interprétation** est de l'
 
 - C'est la huitième des dix pāramī. Le *Buddhavaṁsa* la compare à une montagne de roche que les vents forts n'ébranlent pas ([Bv 2, v. 151-154][bv2], d'après le pāli).
 - Dhammapāla la définit comme « the unshakeable determination to undertake (activity for the good of others) », et, quand il ramène les dix pāramī à six, il la dit incluse dans toutes ([traité des pāramī][dhp], v et xii).
-- Luang Por Jamnian : « Whenever we make a determination, perfection is created. » Au niveau supérieur, l'effort est devenu une habitude ([*The Path Toward Nibbana*][ptn], p. 90).
+- Luang Por Jamnian : « Whenever we make a determination, perfection is created. » ([*The Path Toward Nibbana*][ptn], p. 90).
 - À Soṇa, découragé malgré ses efforts, le Bouddha parle d'un luth : ni trop tendu, ni trop lâche. Puis il lui dit : « vīriyasamathaṁ adhiṭṭhaha », « you should focus on energy and serenity » ([AN 6.55][sona]). C'est le verbe de la même famille qu'adhiṭṭhāna.
-- La paix (upasama) est l'un des quatre adhiṭṭhāna de [MN 140][mn140], avec la sagesse, la vérité et la générosité. Le traducteur y rend le mot par « foundations », pas par « résolution ».
+- La paix (upasama) est l'un des quatre adhiṭṭhāna de [MN 140][mn140], où le mot est traduit par « foundations ».
 
 **Ce qui ne colle pas à cet usage.**
 
@@ -28,7 +29,7 @@ Dans ce document, **Sources** rapporte les textes. **Interprétation** est de l'
 - Le degré suprême, chez Jamnian, va « even to the point of sacrificing one's own life » (p. 90). Ce n'est pas 從容.
 - « Simplement, proprement, calmement » n'est pas une formule des sources. La plus proche que j'aie trouvée est dans le *Mettā Sutta* : « unbusied, living lightly, alert, with senses calmed » ([Snp 1.8][snp]).
 
-**Les deux autres mots, en une ligne.** Cetanā est l'intention présente dans tout acte (« It is intention that I call deeds », [AN 6.63][an663]) ; sammā-saṅkappa est la direction juste de la pensée, vers le renoncement, la bienveillance et la non-violence ([SN 45.8][sn458]).
+Les deux autres mots : cetanā est l'intention présente dans tout acte ([AN 6.63][an663]) ; sammā-saṅkappa, la direction juste de la pensée ([SN 45.8][sn458]).
 
 ## 2. Où se rangent les autres qualités
 
@@ -40,60 +41,91 @@ Dans ce document, **Sources** rapporte les textes. **Interprétation** est de l'
 | Muditā, joie pour autrui | **non** | non | oui |
 | Kataññutā, gratitude | non | non | non |
 
-Les dix et les six viennent de [Dhammapāla][dhp] (iii et xii), les quatre de [Jamnian][ptn] (p. 91-92). Dhammapāla ramène lui-même les dix aux six.
+Les dix et les six viennent de [Dhammapāla][dhp] (iii et xii), les quatre de [Jamnian][ptn] (p. 91-92).
 
 - **Khanti** est d'abord la patience devant ce qui blesse : « the endurance of harm imposed by beings and formations » ([Dhammapāla][dhp], v). Jamnian la traduit par « Tolerance », face au désaccord et à la critique (p. 89). Rester devant l'ouvrage relève plutôt de viriya, l'énergie. *Interprétation :* khanti convient pour accueillir un essai raté ou une attente sans s'irriter.
 - **Muditā** : être heureux des bienfaits que d'autres reçoivent pour leurs actes justes, sans jalousie ([Jamnian][ptn], p. 91). *Interprétation :* l'usage de Xavier, apprécier l'œuvre de ceux qui l'ont précédé, en est proche.
-- **Mettā** veut le bien de l'autre, « without expecting anything in return » ([Jamnian][ptn], p. 91). Ce n'est pas un remerciement.
-- **Kataññutā** dit mieux le merci. Les textes rangent parmi les personnes rares « one who is grateful and thankful », *kataññū katavedī* ([AN 2.119][an2]). *Interprétation :* créditer un auteur, c'est cette gratitude rendue visible. Dhammapāla réunit d'ailleurs les deux gestes dans la pratique de la vertu : le bodhisattva « remembers help rendered to him by others, rejoices in their merits » ([traité][dhp], x).
+- **Mettā** veut le bien de l'autre et de soi, « without expecting anything in return » ([Jamnian][ptn], p. 91). Voir la section 3.
+- **Kataññutā**, non retenue, est le mot exact pour le merci : « one who is grateful and thankful », *kataññū katavedī* ([AN 2.119][an2]).
 
-Je ne développe pas les autres pāramī. Une seule sert directement ici : **sacca**, la vérité, pour dire de qui vient une idée.
+Parmi les autres pāramī, une seule sert directement ici : **sacca**, la vérité, pour dire de qui vient une idée.
 
-## 3. La patience et l'épuisement
+## 3. Mettā envers soi
+
+**Ce que disent les suttas.** Le Bouddha constate qu'on ne trouve « no one dearer than oneself », et en tire une conséquence pour les autres : ne pas leur nuire ([Ud 5.1][ud51], [SN 3.8][sn38]). Ce n'est pas une consigne de méditer sur soi. Le *Mettā Sutta* étend la bonté à tous les êtres, sans étape « moi d'abord » ([Snp 1.8][snp]).
+
+**Ce qu'ajoute le commentaire.** C'est Buddhaghosa, dans le *Visuddhimagga*, qui écrit : « First of all it should be developed only towards oneself ». Il relève lui-même que les textes qu'il cite n'en parlent pas. Sa réponse : on se prend comme **exemple**. Je veux être heureux, les autres aussi. Pratiquée cent ou mille ans envers soi seul, elle ne mènerait pas à l'absorption ([Vism IX, 8-11][vism], p. 292-293). Jamnian inclut aussi soi-même : « goodwill toward oneself and others » ([*Path*][ptn], p. 91).
+
+**Ce qu'elle n'est pas.**
+
+- *Karuṇā*, la compassion, répond à une souffrance ; mettā souhaite le bien, même quand rien ne va mal ([Vism IX, 92][vism], p. 311 ; [Jamnian][ptn], p. 91).
+- *La complaisance.* L'ennemi proche de mettā est l'avidité, qui lui ressemble parce qu'elle aussi voit les qualités ([Vism IX, 98][vism], p. 312-313).
+
+**Peut-on l'adresser à une note ? Non.** Les demeures divines « have living beings as their object » ([Vism III, 113][vism], p. 107).
+
+**Interprétation.** La bonté de Xavier va à celui qui a produit la note : pas de dureté envers soi pour un essai raté. Juger la note reste permis, et s'y attacher parce qu'elle est de soi serait l'ennemi proche.
+
+## 4. Suññatā : vide, donc sans importance ?
+
+**Ce que disent les textes.** Le monde est dit vide « because it's empty of self or what belongs to self » ([SN 35.85][sn3585]). Pas vide de valeur, ni inexistant. Dans la méditation sur le vide, on voit absent ce qui est absent, et « as to what remains they understand that it is present » ([MN 121][mn121]). Jamnian appelle ce vide « a state of freedom from attachment and clinging » ([*Illuminated by Love*][ibl], p. 130).
+
+**Ce qui soutient « jetable ».** Le radeau est fait « for crossing over, not for holding on » : une fois passé, on le laisse. Et quand on brûle les branches du bois voisin, personne ne se croit brûlé ([MN 22][mn22]).
+
+**Ce qui contredit « ce n'est pas grave », pris au sens d'indifférent.**
+
+- Le radeau sert d'abord. On le construit, on pagaie, et on reconnaît qu'il a été « very helpful » ([MN 22][mn22]).
+- L'équanimité a pour ennemi proche l'« equanimity of unknowing », qui ignore défauts et qualités ([Vism IX, 101][vism], p. 313).
+- Les derniers mots du Bouddha tirent de l'impermanence le soin, pas le relâchement : « Conditions fall apart. Persist with diligence » ([DN 16][dn16]).
+
+**Interprétation.** « Ce n'est pas grave » est juste pour l'amour-propre : une note ratée ne dit rien de ce que vaut Xavier. C'est faux pour l'ouvrage : on la fait proprement, puis on la garde ou on la jette sans peine. Suññatā et « proprement » vont ensemble.
+
+## 5. La patience et l'épuisement
 
 **Les sources ne sont pas d'accord entre elles.**
 
-- *Pour la mesure.* « When energy is too forceful it leads to restlessness. When energy is too slack it leads to laziness » ([AN 6.55][sona]). Le Bouddha raconte aussi avoir cessé de réfléchir, même à de bonnes pensées : « when the body is tired, the mind is stressed » ([MN 19][mn19]). Dans un autre livre, Jamnian dit que l'effort, facteur d'éveil, « does not involve straining oneself » ([*Illuminated by Love*][ibl], p. 129).
+- *Pour la mesure.* « When energy is too forceful it leads to restlessness. When energy is too slack it leads to laziness » ([AN 6.55][sona]). Réfléchir trop longtemps fatigue, même à de bonnes pensées ([MN 19][mn19]). Dans un autre livre, Jamnian dit que l'effort, facteur d'éveil, « does not involve straining oneself » ([*Illuminated by Love*][ibl], p. 129).
 - *Contre l'usage de Xavier.* Jamnian loue celui qui continue « while feeling distressed and burned-out » ([*Under the Bodhi Tree*][ubt], p. 19), et écrit « Persevere despite feeling exhausted » ([*Path*][ptn], p. 89). Le Bouddha d'[AN 2.5][an25] accepte que sa chair se dessèche plutôt que de cesser l'effort.
 
-Ces passages durs parlent de la libération et des vertus, pas d'un métier. Mais on ne peut pas dire que « les pāramī » interdisent de s'épuiser.
+Ces passages parlent de la libération, pas d'un métier. Mais on ne peut pas dire que « les pāramī » interdisent de s'épuiser.
 
 **Interprétation.** Khanti accepte une difficulté sans aversion ; elle n'oblige pas à ajouter des heures. Le signe de la limite serait simple : quand le travail n'est plus calme, la résolution n'est plus tenue. On s'arrête, on n'a pas échoué.
 
-## 4. La nuit des agents
+## 6. La nuit des agents
 
-**Peut-on dire qu'un agent est patient ?** Pas au sens de ces sources. Dhammapāla décrit la patience comme une endurance ou un « act of consciousness », où domine la non-aversion, avec la compassion ([traité][dhp], v). Elle suppose donc un esprit qui pourrait s'irriter. Les textes ne disent rien des machines ; rien ne permet d'y lire une patience des agents. Un agent répète, c'est utile, et cela s'appelle mieux des essais.
+**Peut-on dire qu'un agent est patient ?** Pas au sens de ces sources. Dhammapāla décrit la patience comme une endurance ou un « act of consciousness », où domine la non-aversion, avec la compassion ([traité][dhp], v). Elle suppose donc un esprit qui pourrait s'irriter. Les textes ne disent rien des machines. Ce que fait un agent s'appelle mieux des essais.
 
 **Que fait alors celui qui relance, attend et relit ?** *Interprétation :* les trois gestes demandent deux qualités.
 
 - **Viriya** pour relancer et relire. Dhammapāla prévient : « it is better not to arouse energy at all than to arouse it in the wrong way » (vi). Relancer sans avoir compris le premier essai serait cela.
 - **Khanti** pour attendre, et pour recevoir un résultat décevant.
 
-Les douze heures de la nuit n'achètent donc aucune pāramī à Xavier. Et s'il ne faisait que superviser, le plus formateur lui échapperait : il garde une part de l'ouvrage en main.
+Et Xavier garde une part de l'ouvrage en main : les heures de la nuit ne cultivent rien à sa place.
 
 **Qu'est-ce qui empêche la nuit de trop produire ?** Les textes ne donnent pas de règle pour cela. *Interprétation :* la résolution du soir suffit. « Simplement » veut dire une question lancée à la main, que Xavier a envie de lire le lendemain. Le lendemain, il lit avant de relancer. Si la lecture attend, la nuit se repose aussi. Pas de file, pas de compteur, pas d'usine.
 
-## 5. Deux gestes proposés
+## 7. Deux gestes proposés
 
 Interprétation de l'agent, à décider par Xavier. Les oublier n'est pas une faute.
 
 1. **Avant d'ouvrir ou de relancer, se rappeler la résolution :** simplement, proprement, calmement. Le soir, elle vaut pour ce qu'on confie aux agents : seulement ce qu'on lira. Quand elle ne tient plus, on s'arrête.
-2. **En écrivant une note née du travail d'un autre, le nommer et dire ce qu'on lui doit,** en quelques mots. Cela vaut aussi quand un agent a trouvé la source : le merci va à l'auteur.
+2. **En écrivant une note née du travail d'un autre, le nommer et dire ce qu'on y apprécie,** en quelques mots. C'est muditā rendue visible. Cela vaut aussi quand un agent a trouvé la source.
 
 ## Limites
 
-- **Les desana d'Adam Mizner n'ont pas été écoutées.** « Paramita », « Metta Bhavana », « Purity of Metta » et « Foundation for the Path » sont [en ligne][desana], mais je ne peux pas écouter l'audio et je n'ai pas trouvé de transcription publiée. Rien ici ne leur est attribué. La dernière serait la première à réécouter pour adhiṭṭhāna.
+- **Les desana d'Adam Mizner n'ont pas été écoutées.** « Paramita », « Metta Bhavana », « Purity of Metta » et « Foundation for the Path » sont [en ligne][desana], mais je ne peux pas écouter l'audio et je n'ai pas trouvé de transcription publiée. Rien ici ne leur est attribué.
 - Les livres de Jamnian sont en traduction anglaise, lus aux passages utiles et non en entier. Le thaï n'a pas été vérifié. Les pages sont celles imprimées.
 - Les suttas cités sont lus dans la traduction de Bhikkhu Sujato, avec le pāli en regard ; pour *vīriyasamathaṁ*, d'autres traductions diffèrent.
-- Pour les six pāramitā, la liste vient de Dhammapāla, un auteur du Theravāda. Aucun texte du Mahāyāna n'a été lu.
+- Aucun texte du Mahāyāna n'a été lu : la liste des six pāramitā vient de Dhammapāla, et suññatā est prise ici au sens du Theravāda.
+- Je n'ai pas parcouru tout le canon. Que les suttas ne demandent pas de commencer mettā par soi repose sur les textes cités et sur la remarque de Buddhaghosa.
 - Appliquer ces mots au travail et aux agents est un saut. Dans les sources, ils servent l'éveil.
 
 ## Sources
 
 - Dhammapāla, [*A Treatise on the Paramis*][dhp], trad. Bhikkhu Bodhi, sections iii, v, vi et xii.
 - Luang Por Jamnian, [*The Path Toward Nibbana*][ptn], 2020, p. 87-92 ; [*Under the Bodhi Tree*][ubt], 2013, p. 18-19.
-- [*Illuminated by Love*][ibl], 2016, p. 129.
-- SuttaCentral, trad. Bhikkhu Sujato : [AN 2.5][an25], [AN 2.119][an2], [AN 6.55][sona], [AN 6.63][an663], [MN 19][mn19], [MN 140][mn140], [SN 45.8][sn458], [Snp 1.8][snp] ; [Bv 2][bv2] en pāli.
+- [*Illuminated by Love*][ibl], 2016, p. 129-130.
+- Buddhaghosa, [*The Path of Purification*][vism] (*Visuddhimagga*), trad. Bhikkhu Ñāṇamoli, chap. III et IX.
+- SuttaCentral, trad. Bhikkhu Sujato : [DN 16][dn16], [MN 22][mn22], [MN 121][mn121], [SN 3.8][sn38], [SN 35.85][sn3585], [Ud 5.1][ud51], [AN 2.5][an25], [AN 2.119][an2], [AN 6.55][sona], [AN 6.63][an663], [MN 19][mn19], [MN 140][mn140], [SN 45.8][sn458], [Snp 1.8][snp] ; [Bv 2][bv2] en pāli.
 
 [dhp]: https://www.accesstoinsight.org/lib/authors/bodhi/wheel409.html
 [ptn]: https://jamnian.org/wp-content/uploads/2020/07/The-Path-Towrd-Nibbana-English.pdf
@@ -109,3 +141,10 @@ Interprétation de l'agent, à décider par Xavier. Les oublier n'est pas une fa
 [sn458]: https://suttacentral.net/sn45.8/en/sujato
 [snp]: https://suttacentral.net/snp1.8/en/sujato
 [bv2]: https://suttacentral.net/bv2/pli/ms
+[vism]: https://www.accesstoinsight.org/lib/authors/nanamoli/PathofPurification2011.pdf
+[dn16]: https://suttacentral.net/dn16/en/sujato
+[mn22]: https://suttacentral.net/mn22/en/sujato
+[mn121]: https://suttacentral.net/mn121/en/sujato
+[sn38]: https://suttacentral.net/sn3.8/en/sujato
+[sn3585]: https://suttacentral.net/sn35.85/en/sujato
+[ud51]: https://suttacentral.net/ud5.1/en/sujato
