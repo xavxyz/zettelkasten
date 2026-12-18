@@ -1,5 +1,10 @@
 # Zettelkasten
 
+## Writing here
+
+- **Public repo**, issues and branches included: nothing about students, private repos or other people's lives. Reword ideas from paid courses and name the source.
+- Notes, issues and research in French, quotes in their source's language. Agent docs and skills in English.
+
 ## Agent skills
 
 ### Issue tracker
