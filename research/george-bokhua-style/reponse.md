@@ -1,14 +1,16 @@
 # Le style de George Bokhua, traduit en principes de travail
 
-Réponse au ticket [#4](https://github.com/xavxyz/zettelkasten/issues/4). Recherche menée le 18 décembre 2026.
+Réponse au ticket [#4](https://github.com/xavxyz/zettelkasten/issues/4). Première version le 18 décembre 2026, complétée le même jour après l'accord de Xavier pour lire les sources d'abord refusées. Voir aussi [volume-et-prototypage.md](volume-et-prototypage.md).
 
 ## Conclusion
 
-La netteté de George Bokhua vient moins d'une règle de géométrie que d'un ordre de travail. Il laisse l'idée venir, il dessine laid et beaucoup, il dégage la forme couche après couche, et la géométrie n'arrive qu'à la fin pour nettoyer. La grille sert la forme, elle ne la dicte pas. Quand la règle et l'œil ne sont pas d'accord, l'œil gagne.
+La netteté de George Bokhua vient d'un ordre de travail plus que d'une règle de géométrie. Il laisse l'idée venir sur le papier, dessine beaucoup et sans soin, simplifie la forme passe après passe, puis pose la grille pour nettoyer. Quand la grille et l'œil ne sont pas d'accord, l'œil gagne : « I'm not going to sacrifice the design because of the grid ».
 
-Ce qu'on voit, c'est le résultat : du noir, du blanc, une seule idée par signe. Ce qu'on ne voit pas, c'est le volume d'essais qui le précède.
+Il a aussi une façon précise de s'arrêter, que la première version de ce document n'avait pas trouvée : il s'éloigne, il revient, et si plus rien ne le gêne, c'est fini.
 
-Une réserve pour le cap 清，從容 : le résultat est calme, mais le rythme de travail qu'il décrit ne l'est pas (voir « Ce qui ne se traduit pas »).
+Ce qu'on voit, c'est du noir, du blanc, une idée par signe. Ce qu'on ne voit pas, ce sont les heures : huit à dix au moins pour une forme moyenne, dit-il.
+
+George Bokhua est ici une inspiration, pas un modèle à copier. Son rythme de vie, en particulier, ne va pas avec le cap 清，從容 (voir « Ce qui ne se traduit pas »).
 
 ## Comment lire ce document
 
@@ -18,134 +20,201 @@ Chaque principe a trois parties, toujours dans cet ordre :
 - **Ce que j'ai vu** : une image en lien, et ce que j'y observe. C'est une observation de l'agent, pas une déclaration de l'auteur.
 - **Traduction (interprétation de l'agent)** : ce que le principe pourrait donner pour écrire une note ou conduire une session. George Bokhua ne parle jamais de notes ni d'agents. Tout ce qui est sous ce titre est de moi, et Xavier peut le jeter.
 
-## Ce que j'ai lu et vu, et ce que je n'ai pas pu lire
+Les citations des cours viennent de transcriptions automatiques : la grammaire est celle de l'oral, parfois fautive. Je ne l'ai pas corrigée.
+
+## Ce que j'ai lu et vu
 
 **Lu en entier.**
 
-- L'entretien de George Bokhua avec Ian Paget, podcast Logo Geek, avec sa transcription complète : [logogeek.uk/podcast/george-bokhua][lg]. C'est la source principale de ce document. L'entretien date de 2018 d'après les annuaires de podcasts ; la page elle-même ne m'a pas donné de date.
-- La présentation de son application de cours Logoformation, avec un texte à la première personne : [studio.com/apps/george/bokhua][studio].
-- Son profil Dribbble : [dribbble.com/george-bokhua][dr] et [la page « about »][drabout].
+- L'entretien avec Ian Paget, podcast Logo Geek, avec sa transcription : [logogeek.uk][lg]. Il date de 2018 d'après les annuaires de podcasts.
+- Un second entretien, écrit, avec Nini Papashvili pour le Design Institute de Tbilissi, daté du 23 janvier 2024 : [designinstitute.ge][di].
+- Les transcriptions de ses trois cours Skillshare, qui sont publiques sur la page de chaque cours : [Logo Design with Grids][sk1], [Gridding with the Golden Ratio][sk2], [Design a Logo in Modern Style][sk3]. Le site refuse les lectures automatiques ; je les ai lues dans les copies d'archive.org. Une seule leçon manque : « Gridding », onze minutes, dans le troisième cours.
+- Un extrait du livre publié par l'éditeur, la section « Less Is More » : [Rockport sur Medium][medium], 10 novembre 2025, lu dans sa copie d'archive.org.
+- La présentation de son application de cours : [studio.com][studio]. Son profil Dribbble : [profil][dr], [page « about »][drabout].
 
 **Lu en partie.**
 
-- Le livre *Principles of Logo Design* (Rockport, 2022) : **je n'ai pas pu lire le texte du livre.** J'ai lu la description de l'éditeur ([Quarto][quarto]) et la table des matières reproduite par un libraire ([Bookcurl][toc]). Les titres de sections cités plus bas viennent de cette table. Ce que ces sections disent, je ne le sais pas.
-- Un article d'Adobe qui cite George Bokhua : [adobe.com][adobe]. Je l'ai lu à travers un outil qui résume la page ; les citations sont données entre guillemets par l'outil, je ne les ai pas contrôlées sur la page brute.
+- Le livre *Principles of Logo Design* (Rockport, 2022). En plus de l'extrait ci-dessus, j'ai lu la description de l'éditeur ([Quarto][quarto]), la table des matières ([O'Reilly][oreilly], [Bookcurl][toc]) et les premières lignes des chapitres 2, 4 et 5 sur O'Reilly. **Je n'ai pas lu le reste.**
+- Un article d'Adobe qui le cite : [adobe.com][adobe]. Je ne l'ai lu qu'à travers un outil qui résume. Deux lectures m'ont donné les mêmes citations sur les esquisses et les options ; une citation sur les angles n'est apparue qu'une fois, je ne l'utilise plus.
 
 **Pas pu lire.**
 
-- Ses trois cours Skillshare ([Logo Design with Grids][sk1], [Gridding with the Golden Ratio][sk2], [Design a Logo in Modern Style][sk3]) : le site refuse les lectures automatiques, et les vidéos sont payantes. Je ne connais que leurs titres.
-- Un extrait du livre publié par l'éditeur sur Medium ([lien][medium]) : accès refusé.
-- Son Instagram et son Behance : accès refusé. Je n'ai donc vu aucune de ses esquisses sur calque, dont parle l'entretien.
-- Les pages de chaque image sur Dribbble : je n'ai pas pu lire les descriptions ni les dates. Je ne connais que les titres.
-- Je n'ai trouvé aucun cours Domestika à son nom.
+- Les sections du livre sur les corrections optiques (« Same-sized Look », « Bone Effect », « Overshoot », « Balancing »), « Rule or No Rule? » et la préface. Le contrôle automatique de ma session a refusé les copies d'archive.org de ces pages, deux fois. Je n'ai pas contourné.
+- La page brute de l'article Adobe, pour la même raison.
+- Les vidéos des cours elles-mêmes : je n'ai que le texte, pas l'image.
+- Instagram et Behance. Je n'ai donc vu aucune de ses esquisses sur calque.
+- Les aperçus Google Books et Amazon : la recherche Google Books a échoué (quota dépassé), et je n'ai pas essayé Amazon.
+- Les pages de chaque image sur Dribbble (descriptions, dates). Je ne connais que les titres.
+- Je n'ai trouvé aucun cours Domestika, ni aucune conférence filmée où il parle.
 
-**Images vues.** Seize images de son profil Dribbble, en taille réduite (800 × 600). Je ne les ai pas copiées dans le repo. Je n'ai pas vu les animations.
-
-Sur ces seize images, quinze sont en noir, blanc et gris, sans aucune couleur. Deux d'entre elles se servent du gris pour donner du volume ([Bokhua's knot][knot], [CA monogram][ca]). La seule touche de couleur est le bec orange du cygne sur [la couverture du livre][cover].
+**Images vues.** Seize images de son profil Dribbble, en taille réduite (800 × 600). Je ne les ai pas copiées dans le repo. Quinze sont en noir, blanc et gris, sans aucune couleur. Deux se servent du gris pour donner du volume ([Bokhua's knot][knot], [CA monogram][ca]). La seule touche de couleur est le bec orange du cygne sur [la couverture du livre][cover].
 
 ---
 
-## 1. Peu de moyens
+## 1. Peu de moyens, sans perdre l'identité
 
-**Ce que dit George Bokhua.** Son profil Dribbble tient en trois mots : « simplicity and cleanliness » ([Dribbble][dr]). Chez Adobe : « I try to use clean, geometric shapes and stick to 45- or 90-degree angles » ([Adobe][adobe]).
+**Ce que dit George Bokhua.** Sa devise sur Dribbble : « simplicity and cleanliness » ([Dribbble][dr]). Dans un cours : « Simple, clean, and sophisticated, that is how I design » ([cours 2][sk2]).
 
-La description de l'éditeur va dans le même sens, mais ce sont les mots de l'éditeur, pas les siens : le livre montre « how to maximize communication with minimal information », avec des « simple, monochromatic shapes » ([Quarto][quarto]).
+La simplicité a chez lui une limite précise. Le designer de logos est « the person who simplifies the complex forms », et le but est d'arriver à « the essence of the form, and make it as simple as possible without losing its identity » ([cours 3][sk3]). Son test : la silhouette seule doit suffire. « If you just use the silhouette in one color, it should already look as a fox » ([cours 3][sk3]).
 
-À noter : dans le livre, la section s'appelle « Less is More? », avec un point d'interrogation ([table des matières][toc]). Je n'ai pas pu lire ce qu'il y nuance.
+Il simplifie jusque dans l'outil : le moins de points d'ancrage possible, parce que « extra anchor points are the ones that make mark more complex and shape less fluid » ([cours 2][sk2]).
 
-**Ce que j'ai vu.** [Georgian Traditional Music Library][gtml] : un G blanc sur fond noir, et dans son creux une note de musique noire. Deux signes, deux valeurs, rien d'autre. Pas de texte, pas de filet, pas de couleur.
+Il se dit héritier des modernistes : son style est « a continuation of the modernist approach », et il reproche aux débutants des années 2000 d'avoir négligé « the simplicity and standards perfected by modernists over decades » ([Design Institute][di]).
+
+Dans le livre, la section « Less Is More » n'est pas une méthode. C'est une courte histoire de l'idée : le poème de Browning, Mies van der Rohe, le zen, le modernisme, la production de masse. Une phrase sur les jardins zen : « stone is left as stone, and sand is left as sand, without anything extra ». Il y glisse aussi une réserve, sans la développer : ces simplifications semblent inoffensives, mais « there may be more here than we realize at first glance » ([extrait][medium]). La table des matières met un point d'interrogation au titre ([O'Reilly][oreilly]).
+
+**Ce que j'ai vu.** [Georgian Traditional Music Library][gtml] : un G blanc sur fond noir, et dans son creux une note de musique noire. Deux signes, deux valeurs, rien d'autre.
 
 **Traduction (interprétation de l'agent).**
 
-- *Pour une note* : une seule idée, dans un seul registre. Pas de gras partout, pas de liste dans la liste, pas de troisième exemple. Si la note a besoin d'un décor pour tenir, l'idée n'est pas encore claire.
+- *Pour une note* : une seule idée, dans un seul registre. Le test de la silhouette devient : le titre seul dit-il déjà l'idée ? Et la limite compte autant que la réduction : on enlève tant que l'idée reste reconnaissable, pas au-delà.
 - *Pour une session* : une seule question par session, écrite avant de commencer.
 
-## 2. Laisser venir, puis dessiner laid
+## 2. L'idée vient sur le papier
 
-**Ce que dit George Bokhua.** Il ne commence pas tout de suite : « I read it, and I let it settle for several days, I don't do anything ». Il demande toujours dix jours avant la première présentation : « I always ask for ten day period before my initial presentation ». Puis il esquisse sans soin : « I usually do very rough, very pretty much ugly sketches ». Le savoir-faire est dans le regard, pas dans le trait : il a appris à voir « what could turn into a nice, aesthetic element » ([Logo Geek][lg]).
+**Ce que dit George Bokhua.** Il laisse d'abord reposer : « I read it, and I let it settle for several days, I don't do anything » ([Logo Geek][lg]). Il évite de regarder le travail des autres avant de commencer ([Design Institute][di]).
 
-**Ce que j'ai vu.** Je n'ai vu aucune de ses esquisses (Instagram inaccessible). L'image la plus proche d'un état de travail est [nude grid][nude] : une figure assise, tracée d'un trait noir épais et ouvert, avec les lignes de construction encore visibles autour. On y voit un dessin en cours, pas un objet fini.
+Puis il dessine, parce que l'idée ne précède pas le dessin : « It rarely happens where do you have idea beforehand and then you execute it. Usually, ideas pop up on a paper while you are working at it » ([cours 1][sk1]). Les esquisses sont sans soin : « very rough, very pretty much ugly sketches » ([Logo Geek][lg]). Esquisser, c'est faire connaissance avec la forme ([cours 2][sk2]).
+
+Il demande du temps sans interruption : « turn off your phones », et « prepare for two three hours of sketching » ([cours 1][sk1]).
+
+**Ce que j'ai vu.** Je n'ai vu aucune de ses esquisses. L'image la plus proche d'un état de travail est [nude grid][nude] : une figure assise, tracée d'un trait noir épais et ouvert, avec les lignes de construction encore visibles autour.
 
 **Traduction (interprétation de l'agent).**
 
-- *Pour une note* : le premier jet a le droit d'être laid. Xavier dicte ou jette trois lignes sans les soigner. Ce jet n'est pas une note, c'est la matière.
-- *Pour une session* : le délai est demandé d'avance, il n'est pas subi. Une recherche lancée le soir et lue le lendemain suit la même logique que ses dix jours.
+- *Pour une note* : le premier jet a le droit d'être laid. Xavier dicte ou jette trois lignes sans les soigner. Ce jet n'est pas une note, c'est la matière. Et on n'attend pas d'avoir l'idée pour écrire : elle vient en écrivant.
+- *Pour une session* : un temps protégé, sans autre fenêtre ouverte. Le délai avant de commencer est choisi, il n'est pas subi.
 
-## 3. Dégager la forme couche après couche
+## 3. Simplifier passe après passe
 
-**Ce que dit George Bokhua.** Il compare son travail à la sculpture, pas à la peinture : « I'm looking at it as a sculpting process ». Il pose un calque sur l'esquisse, retrace, replie, retrace : « I might have six, seven stacks of tracing papers just tracing that one initial image and just trying to bring the form out more and more ». Le calque sert à affiner, pas à multiplier les pistes : « tracing paper usually is for refining it » ([Logo Geek][lg]).
+**Ce que dit George Bokhua.** Il compare son travail à la sculpture : « I'm looking at it as a sculpting process ». Il pose un calque sur l'esquisse, retrace, replie, retrace : « six, seven stacks of tracing papers just tracing that one initial image » ([Logo Geek][lg]).
 
-Le livre découpe l'esquisse en trois temps, d'après ses titres : « The Initial Stage », « The Refinement Stage », « The Fine-Tuning Stage » ([table des matières][toc]). Je n'ai pas lu ces sections.
+À chaque passe il cherche où réduire : « While sketching, I'm looking for opportunities to simplify the form ». Le vocabulaire est court : « think in terms of circle, ellipse, and spiral ». Et la méthode est modeste : « most process is based on trial and error » ([cours 2][sk2]).
+
+L'essentiel se fait sur le papier. Il conseille de pousser l'esquisse au maximum avant l'ordinateur, et estime alors le signe fait à 70 % ([cours 1][sk1]). Il dit avoir « reintroduced paper and pencil » à une époque où on ne le faisait plus ([Design Institute][di]).
 
 **Ce que j'ai vu.** [Before afters 1][ba] montre deux logos repris. Pour Magti (2019), une boucle au trait fin devient un nœud épais et compact. Pour Old Tbilisi (2023), un T orné d'arcades, avec un médaillon à rosace au pied, devient un T simple dont les deux creux sont deux bouteilles. Dans les deux cas, la reprise garde l'idée et enlève de la matière.
 
 **Traduction (interprétation de l'agent).**
 
-- *Pour une note* : chaque passage repart de la version précédente et enlève quelque chose. On ne recommence pas de zéro, et on n'ajoute pas. Trois passages au plus : le jet, la reprise, le réglage.
+- *Pour une note* : chaque passe repart de la version précédente et enlève quelque chose. On ne recommence pas de zéro, et on n'ajoute pas.
 - *Pour une session* : quand Xavier reformule une note rédigée par l'agent, c'est un calque de plus sur le même dessin. Ce geste fait partie de la fabrication, ce n'est pas un contrôle après coup.
 
-## 4. La géométrie vient après, pour nettoyer
+## 4. La grille ordonne, et elle vient à son heure
 
-**Ce que dit George Bokhua.** La grille n'est pas un moule où verser l'idée : « Some people think the gridding is like you do the grids, and then you pour in the information inside the grid which, I rarely do that ». Elle arrive une fois l'esquisse importée : « As soon as I import the sketch, I just start seeing where can I use the perfect geometrical shapes, like circle, like square ». Les formes parfaites deviennent des morceaux du logo : « You use it as a cleaner elements for the logo so it's geometrically better looking ». Les détails qui résistent sont faits à la main ([Logo Geek][lg]).
+**Ce que dit George Bokhua.** La grille sert à ordonner et à trouver les défauts. Elle lui permet de voir « those smaller inconsistencies after the initial sketching process » ([cours 1][sk1]). Les formes géométriques parfaites donnent leur perfection au signe : elles ont « this innate feel of perfection » ([cours 1][sk1]).
 
-Sa référence est Josef Müller-Brockmann : le livre sur les systèmes de grille est, dit-il, « pretty much the only book I actually got some knowledge out of » ([Logo Geek][lg]).
+Le moment dépend de la complexité. *Correction par rapport à la première version, qui disait « toujours après ».* Pour un signe simple, il trace la grille sur le papier, avant de dessiner. Pour un signe complexe : « I prefer to do gridding afterwards », quand le signe est fait à 80 ou 90 % ([cours 2][sk2]). Et parfois pas du tout : pour une lettre K faite de droites à 45 degrés, poser une grille n'a pas de sens ([cours 3][sk3]).
 
-**Ce que j'ai vu.** [Mathematical Engine][me] : une forme claire sur fond noir, faite d'un cercle traversé par un anneau en ellipse. Les cercles de construction sont laissés visibles, en traits fins. Les courbes de la forme semblent suivre ces cercles. Sur [la couverture du livre][cover], le cygne blanc est posé sur un tracé de carrés et d'arcs de cercle.
+Il ne verse pas l'idée dans un moule : « Some people think the gridding is like you do the grids, and then you pour in the information inside the grid which, I rarely do that » ([Logo Geek][lg]). Trop de grille est un signal : « when it gets too complicated where there's too much grid points on the mark, that's when it's good time to stop. Cut it » ([cours 2][sk2]).
 
-**Traduction (interprétation de l'agent).**
+Ses lectures de départ : Josef Müller-Brockmann pour les grilles, Wucius Wong pour la forme ([cours 3][sk3]).
 
-- *Pour une note* : la structure se pose à la fin. D'abord l'idée, dite comme elle vient. Ensuite seulement le gabarit : titre, origine, lien avec sa raison. Un gabarit rempli case par case donne une note conforme et vide.
-- *Pour une session* : même chose pour un plan de séance ou de recherche. On cherche d'abord ce qu'on veut dire, on range après.
-
-## 5. Quand la règle et l'œil se contredisent, l'œil gagne
-
-**Ce que dit George Bokhua.** Sur le nombre d'or : « I love the idea but it's not necessary ». Et plus net : « you can't sacrifice the good design for the sake of some idea ». Il assume de rompre la règle : « I'll always break the Golden Rule if I subjectively believe that other ratio will work better » ([Logo Geek][lg]).
-
-Le livre a une section « Rule or No Rule? » et plusieurs sections dont les titres désignent des corrections optiques : « Same-sized Look », « Bone Effect », « Overshoot », « Balancing » ([table des matières][toc]). **Je n'ai pas lu ces sections.** Je ne peux donc pas rapporter ce qu'il dit des corrections optiques, seulement qu'il leur consacre une part du chapitre « Visual Matters ».
-
-**Ce que j'ai vu.** Dans [nude grid][nude], les guides sont des droites, des cercles et des ellipses, mais le trait épais ne les suit pas partout : autour de la tête, l'ellipse fine et le contour épais ne se superposent pas. La construction explique une partie du dessin, pas tout.
+**Ce que j'ai vu.** [Mathematical Engine][me] : une forme claire sur fond noir, faite d'un cercle traversé par un anneau en ellipse. Les cercles de construction sont laissés visibles, en traits fins, et les courbes de la forme semblent les suivre. Sur [la couverture du livre][cover], le cygne blanc est posé sur un tracé de carrés et d'arcs de cercle.
 
 **Traduction (interprétation de l'agent).**
 
-- *Pour une note* : les règles de la boîte (une idée par note, une phrase de Xavier, un lien qui dit son pourquoi) sont des guides. Si une note est juste et qu'elle enfreint une règle, on garde la note. Cela rejoint la carte : « Le goût reste à la review de Xavier. »
-- *Pour une session* : un contrôle automatique vérifie la règle. Il ne remplace pas l'œil. On ne durcit une règle qu'après l'avoir vue échouer.
+- *Pour une note* : pour une note simple, un gabarit posé d'avance aide (titre, origine, lien). Pour une idée difficile, on écrit d'abord comme elle vient, et on range quand elle est presque là. Si le gabarit prend plus de place que l'idée, on coupe dans le gabarit.
+- *Pour une session* : même chose pour un plan de séance ou de recherche.
+
+## 5. Quand la grille et l'œil se contredisent, l'œil gagne
+
+**Ce que dit George Bokhua.** C'est le point où les cours sont les plus nets. « It's more important to have a good solution maintained rather than have it nicely gridded. » Et pendant les finitions : « I'm not going to sacrifice the design because of the grid », il corrige alors « by my hands and eyes » ([cours 2][sk2]). Sur le nombre d'or : « I love the idea but it's not necessary » ([Logo Geek][lg]).
+
+Il donne des corrections optiques concrètes :
+
+- Le blanc paraît plus épais que le noir : « white space looks thicker than a black space. Black space has more gravity ». Il donne donc trois unités au noir et deux au blanc ([cours 1][sk1]).
+- Une forme sombre paraît plus petite : il l'élargit, quitte à abandonner l'égalité mesurée. « I'm ready to sacrifice the idea » ([cours 1][sk1]).
+- Deux espaces de même mesure peuvent sembler inégaux : « it might same inside but it looks thicker so I'm going to fix that » ([cours 3][sk3]).
+- Il faut regarder de loin : « Always look at your mark from afar », parce que le signe doit tenir en petit ([cours 2][sk2]).
+
+Le livre a des sections nommées « Overshoot », « Bone Effect », « Same-sized Look » et « Balancing » ([O'Reilly][oreilly]). **Je ne les ai pas lues.** Ce qui précède vient des cours, pas du livre.
+
+Sur la discipline en général : le design se tient « somewhere between science and art », et sans cet équilibre il ne peut pas travailler ([Design Institute][di]).
+
+**Ce que j'ai vu.** Dans [nude grid][nude], les guides sont des droites, des cercles et des ellipses, mais le trait épais ne les suit pas partout : autour de la tête, l'ellipse fine et le contour épais ne se superposent pas.
+
+**Traduction (interprétation de l'agent).**
+
+- *Pour une note* : les règles de la boîte sont des guides. Si une note est juste et qu'elle enfreint une règle, on garde la note. « Regarder de loin » se traduit bien : relire la note seule, hors de son contexte, quelques jours plus tard.
+- *Pour une session* : un contrôle automatique vérifie la mesure. L'œil vérifie l'effet. La carte le dit déjà : « Le goût reste à la review de Xavier. »
 
 ## 6. Une trouvaille, creusée longtemps
 
-**Ce que dit George Bokhua.** Il ne croit pas à l'invention permanente : « a good designer can only come up with maybe five, ten different [...] techniques that you strong at, and the key is to find the technique, just branch it out, dig deeper ». Son exemple est sa série d'animaux en espace négatif : « I found out how to fold the head into the body », puis « I started branching it out » ([Logo Geek][lg]).
+**Ce que dit George Bokhua.** « A good designer can only come up with maybe five, ten different [...] techniques that you strong at, and the key is to find the technique, just branch it out, dig deeper ». Son exemple : les animaux en espace négatif. « I found out how to fold the head into the body », puis « I started branching it out » ([Logo Geek][lg]).
 
-Il en dit aussi le prix : « now I'm sort of stuck with my style », et « to get up there means also you have to lock down your language. So that could be also sort of hindering development » ([Logo Geek][lg]).
+Il en dit le prix : « now I'm sort of stuck with my style », et verrouiller son langage peut gêner le développement ([Logo Geek][lg]).
 
-**Ce que j'ai vu.** [neg fox revamped][fox] : une masse noire enroulée, qui est à la fois le corps et la queue d'un renard. La tête est le blanc laissé au milieu. Le titre dit que c'est une reprise d'un logo plus ancien. [Neg Owl Flight][owl] applique la même trouvaille à un autre animal : une aile noire, et la tête de la chouette en réserve blanche.
-
-**Traduction (interprétation de l'agent).**
-
-- *Pour une note* : quand une forme de note marche (par exemple « l'erreur avant la règle »), la réemployer sur d'autres sujets au lieu d'en inventer une nouvelle à chaque fois. Peu de formes, bien possédées.
-- *Pour une session* : même sobriété pour les façons de travailler. Deux ou trois déroulés de session suffisent. Son avertissement vaut aussi : un langage verrouillé peut finir par gêner.
-
-## 7. Beaucoup d'essais, et l'accident compte
-
-**Ce que dit George Bokhua.** Il vend trois pistes et en fait bien plus : « I end up doing, maybe, eight, ten … there have been cases of fifteen to twenty concepts before it's finalised ». Il dit avoir rempli plus de cent carnets d'esquisses. L'imprévu fait partie de la méthode : « accident is a key component of the whole process », parce que « when you do a lot of work, you try a lot of things ». Le livre a une section « Experimentation and Accidents » ([table des matières][toc], non lue). Son conseil final : mettre « more and more and more time into one piece until you get it right » ([Logo Geek][lg]).
-
-Mais il montre peu. Chez Adobe : « Don't show clients sketches », et « Don't overwhelm the clients with options [...] They trust you, the logo designer, to show the best few » ([Adobe][adobe]).
-
-**Ce que j'ai vu.** [Complete set of logos for Georgian Brands][set] : quarante signes noirs sur une seule planche, rangés en cinq lignes de huit. La plupart sont très simples. Quelques-uns sont détaillés (des façades de bâtiments, un lion, un bouledogue) : son style n'est pas uniformément minimal. La planche montre le volume derrière chaque image isolée.
+**Ce que j'ai vu.** [neg fox revamped][fox] : une masse noire enroulée, qui est à la fois le corps et la queue d'un renard. La tête est le blanc laissé au milieu. [Neg Owl Flight][owl] applique la même trouvaille à une chouette : une aile noire, la tête en réserve blanche.
 
 **Traduction (interprétation de l'agent).**
 
-- *Pour une note* : l'agent peut produire beaucoup de brouillons, cela ne coûte rien. Xavier n'en voit que les meilleurs, un à la fois. La carte le dit déjà : pas de limite au nombre de notes, mais une relecture légère.
+- *Pour une note* : quand une forme de note marche, la réemployer sur d'autres sujets. Peu de formes, bien possédées.
+- *Pour une session* : deux ou trois déroulés de session suffisent. Son avertissement vaut aussi : un langage verrouillé peut finir par gêner.
+
+## 7. Beaucoup d'essais, beaucoup d'heures, et l'accident compte
+
+**Ce que dit George Bokhua.** Il donne des chiffres.
+
+- Les esquisses : un designer expérimenté trouve en cinq ou six essais, mais un débutant devrait remplir cinq ou six pages, « 40 to 50 different directions » ([cours 1][sk1]).
+- Les heures : « If you work for two, three hours on the mark, you need at least eight to 10 hours, even more, to get the form right ». Un signe complexe : quatre à cinq jours pleins ([cours 2][sk2]).
+- Les pistes : il en vend trois et en fait « eight, ten », parfois quinze à vingt ([Logo Geek][lg]).
+- Le projet entier : deux à trois semaines ([Design Institute][di]).
+
+L'accident fait partie de la méthode : « accident is a key component of the whole process » ([Logo Geek][lg]). Il faut le guetter : « you always have to sharpen your eyes for such a lucky accidents » ([cours 1][sk1]).
+
+Mais il montre peu, et pas brut : trois propositions, « at about 80 percent finalized, in grayscale » ([livre, chapitre 5][oreilly5]). Chez Adobe : « Don't show clients sketches » ([Adobe][adobe]).
+
+**Ce que j'ai vu.** [Complete set of logos for Georgian Brands][set] : quarante signes noirs sur une seule planche, en cinq lignes de huit. La plupart sont très simples. Quelques-uns sont détaillés (des façades, un lion, un bouledogue) : son style n'est pas uniformément minimal.
+
+**Traduction (interprétation de l'agent).**
+
+- *Pour une note* : beaucoup de brouillons, peu de notes montrées, et montrées presque finies. La question de savoir qui porte ce volume est traitée dans [volume-et-prototypage.md](volume-et-prototypage.md).
 - *Pour une session* : noter l'accident quand il arrive. Une recherche qui répond à côté, un lien inattendu : c'est souvent la part utile.
 
-## 8. S'arrêter quand la forme est là
+## 8. S'arrêter : s'éloigner, revenir, et voir si quelque chose gêne
 
-**Ce que dit George Bokhua.** C'est pour lui le point le plus difficile : « the difficult part is to understand when form is already developed ». Il n'en donne aucun critère. Il dit seulement que cela vient avec la pratique : c'est « a lack of a practice », et « sooner or later, you get this better feeling ». Le risque qu'il nomme est de passer à côté : les débutants « might not see potential in that line » ([Logo Geek][lg]).
+*Ce principe est corrigé. La première version disait qu'il ne donnait aucun critère. C'était faux : les cours en donnent plusieurs.*
 
-**Ce que j'ai vu.** [T for Old Tbilisi][t] : un T blanc à empattements sur fond noir. Les deux creux sous la barre sont deux bouteilles. Il n'y a rien à retirer sans perdre soit la lettre, soit les bouteilles. C'est ma lecture du point d'arrêt, pas la sienne.
+**Ce que dit George Bokhua.**
+
+- **Le test du repos.** À la fin d'un signe : « I'm going to sit over it, and if I look at it after 10 minutes [...] If nothing bothers me. I'm going to call this mark done » ([cours 1][sk1]).
+- **Se méfier de la fatigue.** « When you get tired, your judgment is not too correct, you get lazy, you convince yourself that work is good enough ». Sa réponse : « Rest for a couple hours. Look at it again », et si le délai le permet, « look at it next day » ([cours 2][sk2]).
+- **Arrêter d'esquisser quand on est sûr.** Si une piste s'impose, « you can just stop and start executing » ([cours 1][sk1]).
+- **Arrêter d'ajouter quand ça s'embrouille.** Trop de points de grille : on coupe ([cours 2][sk2]).
+
+Reste que reconnaître la forme s'apprend : « the difficult part is to understand when form is already developed », et cela vient avec la pratique ([Logo Geek][lg]).
+
+À noter : dans l'article de l'éditeur, le passage sur « the courage to stop » est écrit par l'éditeur, pas par lui ([Medium][medium]).
+
+**Ce que j'ai vu.** [T for Old Tbilisi][t] : un T blanc à empattements sur fond noir, dont les deux creux sont deux bouteilles. Il n'y a rien à retirer sans perdre soit la lettre, soit les bouteilles. C'est ma lecture, pas la sienne.
 
 **Traduction (interprétation de l'agent).**
 
-- *Pour une note* : la note est finie quand on ne peut plus rien enlever sans perdre l'idée. La limite de 3 minutes de relecture joue le même rôle : si Xavier doit enquêter pour comprendre, la forme n'est pas là.
-- *Pour une session* : savoir s'arrêter est un jugement, et George Bokhua dit qu'il s'apprend en pratiquant. C'est un argument pour que Xavier garde ce geste, et ne le confie pas à l'agent.
+- *Pour une note* : le signe de fin pourrait être celui-ci : la note a été relue après une pause, et rien ne gêne. C'est un geste court et daté, pas une liste de critères. Une note relue fatigué n'est pas validée.
+- *Pour une session* : c'est une réponse possible à la question de la carte sur « un signe plus net » de fin de note. À discuter et à prototyper, comme Xavier l'a prévu.
+
+---
+
+## Skillshare : faut-il prendre un mois gratuit ?
+
+**Ma réponse : non pour le texte, oui seulement si Xavier veut voir le geste.**
+
+- **Le texte est déjà libre.** Les transcriptions des leçons sont affichées sur la page publique de chaque cours. Tout ce que ce document cite des cours vient de là. Une seule leçon manque : « Gridding » (11 min 17) dans *Design a Logo in Modern Style*.
+- **Ce qu'un compte ajouterait : l'image.** Voir le crayon sur le calque, la grille posée sur le papier, les formes coupées et jointes à l'écran, et les exemples qu'il montre (Frank Stella, Otl Aicher, son cygne, son beagle). Pour des principes d'écriture, cela n'apporte presque rien. Pour sentir le rythme du geste, c'est irremplaçable.
+- **Combien de temps.** Trois cours, 2 h 14 en tout : [Logo Design with Grids][sk1] 32 min, [Gridding with the Golden Ratio][sk2] 45 min, [Design a Logo in Modern Style][sk3] 57 min (durées additionnées depuis les plans des leçons).
+- **Par où commencer.** *Logo Design with Grids*, 32 minutes, dont la description dit qu'il se passe à 80 % sur le papier. C'est là que se trouvent le test du repos et la correction noir/blanc. Ensuite, les leçons 6 à 9 du cours sur le nombre d'or (27 minutes) : c'est là qu'on le voit lâcher la grille pour l'œil.
+- **Le livre ne remplace pas les cours.** Lui-même le dit : « You won't find specific working formulas in this book », le livre est « more as a source of inspiration than a collection of ready-made answers » ([Design Institute][di]). Les cours sont plus précis que le livre sur le geste.
+- **Je n'ai pas vérifié** les conditions actuelles de l'essai gratuit (durée, carte bancaire demandée ou non, résiliation).
+
+**Sur la vidéo de revue** ([YouTube][review]). Elle vient d'une chaîne nommée « Skillshare Course Reviews » : 52 abonnés, vidéo publiée le 14 décembre 2026, 4 vues quand je l'ai regardée, 8 minutes, sans sous-titres. Je n'ai donc pas pu lire ce qu'elle dit à l'oral, seulement sa description.
+
+- Elle ne parle que d'un cours sur trois, celui sur le nombre d'or.
+- Sa description résume ce cours leçon par leçon. J'ai comparé avec la transcription : le résumé est exact.
+- Elle contient un lien d'affiliation, et le dit : la chaîne touche une commission si l'on s'inscrit par ce lien.
+- Tout indique une production en série, probablement automatisée à partir de la transcription publique. Elle n'apprend rien que la page du cours ne donne déjà.
+
+Elle est donc fiable comme résumé, et sans valeur comme avis. Son verdict « worth it » ne doit pas peser dans la décision.
 
 ---
 
@@ -153,47 +222,56 @@ Mais il montre peu. Chez Adobe : « Don't show clients sketches », et « Don't 
 
 Ces points viennent de George Bokhua. Le rapprochement avec le cap est de moi.
 
-- **Le rythme.** Il décrit des journées de douze heures, week-ends compris, pendant six ou sept ans : « I have 12 hour working day every day including Saturdays and Sundays ». Il attribue sa réussite à cela : « perseverance more than the talent ». Il parle aussi d'une peur avant chaque présentation ([Logo Geek][lg]). Le calme est dans ses images, pas dans la vie qu'il raconte. 從容 ne peut pas s'appuyer sur lui pour ce point.
-- **La patience, en revanche, se traduit.** Laisser reposer le brief plusieurs jours, demander dix jours : c'est une lenteur choisie.
-- **Le signe frappe d'un coup.** « Logos are meant to make impact right away » ([Logo Geek][lg]). Une note n'a pas à frapper. Elle doit se laisser juger en 3 minutes, ce qui est autre chose.
-- **Le client.** Une bonne part de l'entretien parle de prix, de plateformes et de relation client. Rien de cela ne concerne la boîte.
+- **Le rythme de vie.** Il décrit des journées de douze heures, week-ends compris, pendant six ou sept ans, et une peur avant chaque présentation ([Logo Geek][lg]). 從容 ne peut pas s'appuyer sur lui pour ce point.
+- **Mais à l'échelle d'un signe, il n'est pas pressé.** Laisser reposer le brief, se reposer deux heures, revenir le lendemain : c'est une lenteur choisie, et elle se traduit.
+- **La perfection.** Il dit que le design permet « to approach perfection », « unlike in life » ([Design Institute][di]). Une boîte de notes en usage n'a pas ce but.
+- **Le signe frappe d'un coup.** « Logos are meant to make impact right away » ([Logo Geek][lg]). Une note n'a pas à frapper. Elle doit se laisser juger en 3 minutes.
+- **Le client.** Prix, plateformes, présentation : rien de cela ne concerne la boîte.
 
 ## Limites
 
-- **Le livre n'a pas été lu.** C'est la limite la plus lourde : c'est là qu'il expose sa méthode en détail, en particulier les corrections optiques et « Less is More? ». Chaque fois que ce document cite le livre, il cite un titre de section, jamais le texte.
-- **Les cours n'ont pas été vus.** Les principes sur la grille reposent sur un seul entretien.
-- **Une seule source longue.** Presque toutes les citations viennent de l'entretien Logo Geek. Il est ancien (2018 selon les annuaires) : George Bokhua a pu changer d'avis depuis, et le livre de 2022 peut le contredire.
-- **Les citations Adobe** ont été lues à travers un outil de résumé.
-- **Les images** ont été vues en petit, sans leurs descriptions. Seize images sur un profil qui en compte des centaines : ce n'est pas un échantillon représentatif, et je n'ai vu aucune esquisse.
+- **Le livre reste presque entièrement non lu.** J'en ai lu une seule section, et quelques lignes de trois chapitres. Rien du livre sur les corrections optiques ni sur « Rule or No Rule? ». Ce que je rapporte sur ces sujets vient des cours.
+- **Les cours sont lus, pas vus.** Les transcriptions sont automatiques, avec des fautes et des mots manquants. Une leçon manque.
+- **Les cours et le premier entretien sont anciens.** Ils semblent antérieurs au livre de 2022 ; je n'ai pas la date des cours. Le second entretien date de 2024 et va dans le même sens, mais il est court.
+- **Les citations Adobe** n'ont pas été contrôlées sur la page brute.
+- **Les images** ont été vues en petit, sans leurs descriptions. Seize images sur des centaines, et aucune esquisse.
 - **Les traductions sont des analogies.** Passer du logo à la note est un saut. Rien ne prouve qu'un principe de dessin fasse une bonne règle d'écriture.
 
 ## Questions nouvelles pour la carte
 
-1. Xavier possède-t-il le livre ? Si oui, vingt minutes sur « Less is More? », « Rule or No Rule? » et « Overshoot » corrigeraient ce document mieux qu'une nouvelle recherche.
-2. Le cap dit « sans hâte ». George Bokhua obtient la netteté par un très grand volume de travail. Qui porte ce volume ici : l'agent, par ses brouillons, ou personne ?
+1. Le test du repos (« je reviens, rien ne me gêne ») peut-il servir de signe de fin d'une note ? Qui fait la pause : Xavier, ou le temps entre deux sessions ?
+2. Le moment du gabarit dépend-il de la difficulté de l'idée, comme le moment de la grille dépend de la complexité du signe ?
 3. Faut-il fixer un petit nombre de formes de notes, ou laisser le langage ouvert ? Il dit lui-même qu'un style verrouillé gêne.
-4. Le moment où s'arrêter reste un jugement sans critère. Est-ce que la limite de 3 minutes suffit comme garde-fou, ou faut-il un signe plus net qu'une note est finie ?
+4. Qui porte le volume d'essais ? Voir [volume-et-prototypage.md](volume-et-prototypage.md).
 
 ## Sources
 
-- [Logo Geek, « An interview with George Bokhua »][lg], entretien avec Ian Paget, avec transcription.
-- [Studio, Logoformation][studio], présentation de son application de cours.
+- [Logo Geek, « An interview with George Bokhua »][lg], avec transcription.
+- [Design Institute, « Principles of Logo Design »][di], entretien du 23 janvier 2024.
+- Skillshare, pages publiques des cours avec transcriptions : [Logo Design with Grids][sk1], [Mastering Logo Design: Gridding with the Golden Ratio][sk2], [Design a Logo in Modern Style][sk3].
+- [Rockport Publishers sur Medium][medium], extrait « Less Is More ».
+- [O'Reilly, fiche et table des matières du livre][oreilly] ; [premières lignes du chapitre 5][oreilly5].
+- [Quarto (Rockport), fiche du livre][quarto] ; [Bookcurl, table des matières][toc].
+- [Studio, Logoformation][studio].
 - [Dribbble, profil][dr] et [page « about »][drabout].
-- [Quarto (Rockport), fiche du livre][quarto].
-- [Bookcurl, table des matières du livre][toc].
 - [Adobe, « Minimalist logo design »][adobe].
+- [YouTube, revue du cours par « Skillshare Course Reviews »][review].
 
 [lg]: https://logogeek.uk/podcast/george-bokhua
+[di]: https://designinstitute.ge/en/blog/657cf909-731a-4c9e-bd71-9b0094446281/
 [studio]: https://studio.com/apps/george/bokhua
 [dr]: https://dribbble.com/george-bokhua
 [drabout]: https://dribbble.com/george-bokhua/about
 [quarto]: https://www.quarto.com/books/9780760376515/Principles-of-Logo-Design
+[oreilly]: https://www.oreilly.com/library/view/principles-of-logo/9780760376522/
+[oreilly5]: https://www.oreilly.com/library/view/principles-of-logo/9780760376522/xhtml/09_Chapter05.xhtml
 [toc]: https://bookcurl.com/products/principles-of-logo-design-9780760376515
 [adobe]: https://www.adobe.com/creativecloud/design/discover/minimalist-logo-design.html
 [medium]: https://medium.com/rockport-publishers/the-hardest-thing-youll-ever-design-is-nothing-377c4aaa2823
 [sk1]: https://www.skillshare.com/en/classes/logo-design-with-grids-timeless-style-from-simple-shapes/683637231
 [sk2]: https://www.skillshare.com/en/classes/mastering-logo-design-gridding-with-the-golden-ratio/774191846
 [sk3]: https://www.skillshare.com/en/classes/design-a-logo-in-modern-style/1200154057
+[review]: https://www.youtube.com/watch?v=PAg3VUamzjg
 [gtml]: https://dribbble.com/shots/27263850-Georgian-Traditional-Music-Library
 [nude]: https://dribbble.com/shots/26727186-nude-grid
 [ba]: https://dribbble.com/shots/27418070-Before-afters-1
