@@ -9,8 +9,9 @@ Réponse au ticket [#17](https://github.com/xavxyz/zettelkasten/issues/17), 18 d
 - **Adhiṭṭhāna** convient : Mizner le traduit justement par « intention ». C'est la résolution qui tient, et « calmement » dit comment la tenir.
 - **Khanti** a sa place devant l'ouvrage : chez Dhammapāla, celui qui est patient et sans agitation persévère dans son travail ; chez Mizner, c'est elle qui fait durer la pratique.
 - **Upekkhā** est le mot pour « calmement » dans l'épuisement : on peut persister épuisé, sans perdre le calme. Elle est à la fois une pāramī et une demeure divine, et accompagne les trois autres demeures. Ce n'est pas l'indifférence.
+- **L'épuisement** demande une nuance : chez Mizner, on peut agir avec un corps fatigué, mais quand l'esprit s'endort, on dort. Et quand le calme se perd, on regarde avant de fuir.
 - **Mettā envers soi** a toute sa place : chez Jamnian, elle va à soi et aux autres ; chez Mizner, sans elle on ne peut pas être bon envers autrui. Au sens strict, elle va à des êtres, pas à une note : on est bon envers celui qui écrit, ses échecs compris.
-- **Suññatā** dit que la note n'est ni moi ni à moi. Cela aide à la jeter sans se blesser. Cela ne dit pas qu'elle est sans importance.
+- **Suññatā** dit que la note n'est ni moi ni à moi. Cela aide à la jeter sans se blesser. Cela n'autorise pas à la négliger.
 - La nuit des agents peut porter les essais, pas la patience : celle-ci reste à celui qui relance, attend et relit.
 
 Dans ce document, **Sources** rapporte les textes et les desana (enseignements oraux). **Interprétation** est de l'agent, et Xavier peut la jeter. Aucune de ces sources ne parle de notes ni d'agents. Les desana de Mizner sont citées par leur titre et un repère de temps.
@@ -30,7 +31,8 @@ Dans ce document, **Sources** rapporte les textes et les desana (enseignements o
 
 - Dans les textes, on se résout à un but, l'éveil, souvent pour le bien des autres. L'exemple de Mizner, une pratique de chaque jour, est plus proche de l'usage de Xavier. Se résoudre à une manière de travailler reste un emprunt.
 - Le degré suprême, chez Jamnian, va « even to the point of sacrificing one's own life » (p. 90). Xavier n'en demande pas tant.
-- « Simplement, proprement, calmement » n'est pas une formule des sources. La plus proche que j'aie trouvée est dans le *Mettā Sutta* : « unbusied, living lightly, alert, with senses calmed » ([Snp 1.8][snp]).
+- « Simplement, proprement, calmement » n'est pas une formule des sources. Les plus proches que j'aie trouvées : chez Mizner, « Just do what you need to do. Relaxed and easy. » (*Six Element*, 21:00) et « You must train yourself for simplicity » (*Talk About My Path*, 22:30) ; dans le *Mettā Sutta*, « unbusied, living lightly, alert, with senses calmed » ([Snp 1.8][snp]). « Proprement » n'y est pas.
+- Le calme ne se commande pas : « Don't beat yourself up about the calm not being perfect now » (*Samatha, Vipassana And The Hindrances*, 20:51). La résolution serait donc d'y revenir, pas de ne jamais le perdre.
 
 Les deux autres mots : cetanā est l'intention présente dans tout acte ([AN 6.63][an663]) ; sammā-saṅkappa, la direction juste de la pensée ([SN 45.8][sn458]).
 
@@ -62,7 +64,7 @@ Les quatre demeures divines : **mettā**, karuṇā (la compassion), **muditā**
 **Les qualités gardées.**
 
 - **Khanti** est la patience devant ce qui blesse : « To not be affected by any conditions at any given moment » ([Jamnian][ptn], p. 89). Elle porte aussi l'ouvrage : Dhammapāla la place juste après l'énergie, dont elle est l'ornement, car « one who is patient and free from restlessness perseveres in his work » ([traité][dhp], v). Mizner la traduit par « patient endurance » et lui donne la durée : « Doing a practice all the time is hard » (*Foundation for the Path*, 17:13 et 18:52). *Interprétation :* rester devant l'ouvrage sans forcer ni se hâter, l'usage que Xavier pressentait, en est proche. Elle convient aussi pour accueillir un essai raté ou une attente sans s'irriter.
-- **Upekkhā** est « a balanced state of mind » ([Jamnian][ptn], p. 92). Les trois autres demeures gardent l'esprit droit quand elles sont « accompanied by equanimity » (p. 92). Chez Mizner, elle fait face aux hauts et aux bas de la vie ; elle soutient le chemin et en est aussi le fruit (*Foundation for the Path*, 28:16 à 29:03). *Interprétation :* c'est elle qui permet de garder ou de jeter une note avec le même calme.
+- **Upekkhā** est « a balanced state of mind » ([Jamnian][ptn], p. 92). Les trois autres demeures gardent l'esprit droit quand elles sont « accompanied by equanimity » (p. 92). Chez Mizner, elle fait face aux hauts et aux bas de la vie ; elle soutient le chemin et en est aussi le fruit (*Foundation for the Path*, 28:16 à 29:03). Celle qui vient du recueillement dépend des conditions ; celle qui « arises because of wisdom » peut durer en parlant et en agissant (*The World is Aflame*, 24:05). *Interprétation :* c'est elle qui permet de garder ou de jeter une note avec le même calme.
 - **Muditā** : être heureux des bienfaits que d'autres reçoivent pour leurs actes justes, sans jalousie ([Jamnian][ptn], p. 91). Mizner y ajoute ses propres progrès : « Appreciate the gain of others. Appreciate the gain of yourself. » (*Purity of Metta*, 26:07). *Interprétation :* l'usage de Xavier, apprécier l'œuvre de ceux qui l'ont précédé, en est proche.
 - **Mettā** veut le bien de l'autre et de soi, « without expecting anything in return » ([Jamnian][ptn], p. 91). Voir la section 3.
 
@@ -96,7 +98,8 @@ Les quatre demeures divines : **mettā**, karuṇā (la compassion), **muditā**
 - Le radeau sert d'abord. On le construit, on pagaie, et on reconnaît qu'il a été « very helpful » ([MN 22][mn22]).
 - L'équanimité a pour ennemi proche l'« equanimity of unknowing », qui ignore défauts et qualités ([Vism IX, 101][vism], p. 313).
 - Mizner met en garde contre un faux lâcher-prise, « The enemy of indifference » : on réprime, ou l'on s'installe dans une « forced equanimity ». Le vrai lâcher-prise laisse de la joie, pīti (*Hapiness and Rapture*, 10:31 à 11:21). Lâcher sans développer mettā rend comme un « dead piece of wood », sans bienfait pour les autres (*Culture Of The Noble Ones*, 21:36).
-- Il demande d'agir, puis de lâcher : « You do your function and let go » (*Foundation for the Path*, 46:57).
+- Il parle pourtant de ce qui perd son importance : « All things cease to matter » (*Looking At No Thing Desana*, 30:23). Il le dit de ce que l'esprit traverse, joie ou tristesse, pas du soin qu'on met à agir.
+- Car il faut agir, et lâcher en agissant : « Renouncing activity is not the answer. Letting go within activity is the skillful means. » (*The 3 Characteristics*, 30:58). Et parler de non-soi sans retenue est « high-minded talk empty of value » (*Anatta*, 03:07).
 - Les derniers mots du Bouddha tirent de l'impermanence le soin, pas le relâchement : « Conditions fall apart. Persist with diligence » ([DN 16][dn16]).
 
 **Interprétation.** « Ce n'est pas grave » est juste pour l'amour-propre : une note ratée ne dit rien de ce que vaut Xavier. C'est faux pour l'ouvrage : on la fait proprement, puis on la garde ou on la jette sans peine. Jeter avec légèreté serait lâcher ; jeter parce que plus rien n'importe serait de l'indifférence. Suññatā et « proprement » vont ensemble.
@@ -110,11 +113,13 @@ Les quatre demeures divines : **mettā**, karuṇā (la compassion), **muditā**
 - *Persister épuisé.* Jamnian écrit que persister « while feeling distressed and burned-out », jusqu'au bout, fait grandir viriya ([*Under the Bodhi Tree*][ubt], p. 19), et « Persevere despite feeling exhausted » ([*Path*][ptn], p. 89). Le Bouddha d'[AN 2.5][an25] accepte que sa chair se dessèche plutôt que de cesser l'effort.
 - *Sans perdre le calme.* Dans le même passage, endurer ce qui est désagréable « without losing calm » fait grandir upekkhā, l'équanimité ([*Under the Bodhi Tree*][ubt], p. 18-19). À son degré suprême, « aches, pain, discomfort » n'affectent plus l'esprit ([*Path*][ptn], p. 90). Le degré suprême de khanti est de dépasser les sensations pénibles du corps et de l'esprit en lâchant l'attachement ([*Path*][ptn], p. 89).
 - *Sans forcer.* L'effort, facteur d'éveil, « does not involve straining oneself » : c'est une persistance continue, sans s'identifier à celui qui la fait ([*Illuminated by Love*][ibl], p. 129). Trop forte, l'énergie mène à l'agitation ; trop lâche, à la paresse ([AN 6.55][sona]).
-- *Endurer la fatigue, chez Mizner.* Il donne en exemple les neuf années où Jamnian ne s'est pas allongé, pour avoir plus de temps pour aider : adhiṭṭhāna, et khanti, « enduring tiredness » (*Foundation for the Path*, 23:15 à 24:02). La bonté donne de l'énergie : « It allows you to work when you're tired » (*Metta Bhavana*, 21:44).
-- *Sans presser, chez Mizner.* Viriya grandit quand on s'en sert : « It's not the more energy you expend, the more tired you become » (*Foundation for the Path*, 15:39). Mais se concentrer en force n'est qu'une forme raffinée de tension. La main posée sur le genou se repose ; celle qui presse sans cesse « gets tired and burns out » (*Culture Of The Noble Ones*, 03:05 à 03:23). Si la pratique n'est jamais qu'amère, « The error is in the way you're practicing » (*Hapiness and Rapture*, 07:00).
+- *Endurer la fatigue, chez Mizner.* Il donne en exemple les neuf années où Jamnian ne s'est pas allongé, pour avoir plus de temps pour aider : adhiṭṭhāna, et khanti, « enduring tiredness » (*Foundation for the Path*, 23:15 à 24:02). La fatigue n'est pas soi : « It is tired. I am not tired. » (*Samatha, Vipassana And The Hindrances*, 13:23).
+- *Se reposer, chez Mizner.* À qui s'endort en méditant : « If you're not fresh, don't do the practice. Sleep. » (*Nibbana*, 29:45). Veiller trop et dormir trop peu est pour lui un manque de retenue (*Samatta Vipassana*, 05:58). Un esprit épuisé ne trouve plus de goût à rien (*Talk About My Path*, 08:31), et c'est la distraction continuelle qui l'épuise (*Samatha, Vipassana And The Hindrances*, 12:38).
+- *Sans presser, chez Mizner.* La main posée sur le genou se repose ; celle qui presse sans cesse « gets tired and burns out » (*Culture Of The Noble Ones*, 03:05 à 03:23). Se détacher de la douleur n'est pas « gritting your teeth » (*Samatta Vipassana*, 45:49). Si la pratique n'est jamais qu'amère, « The error is in the way you're practicing » (*Hapiness and Rapture*, 07:00).
+- *Quand le calme est perdu, chez Mizner.* Fuir ce qui fait souffrir, le repousser ou attendre que cela passe « do not cut it » (*The World is Aflame*, 10:04 à 10:49). Il conseille de voir l'irritation et de se détendre en même temps (*Relaxation*, 07:58). Mais si elle a déjà gagné le corps, on ne se calmera pas « for an hour or so » (*The 3 Characteristics*, 34:54).
 - *Le corps compte.* Réfléchir trop longtemps, même à de bonnes pensées, fatigue le corps, et l'esprit se tend ; le Bouddha apaise alors son esprit ([MN 19][mn19]).
 
-**Interprétation.** Ces passages se complètent : les uns disent jusqu'où aller, les autres comment. C'est ce que dit la phrase de Xavier. Viriya continue, khanti accepte la fatigue sans aversion, upekkhā garde l'esprit égal, adhiṭṭhāna garde « calmement et simplement ». L'épuisement n'est donc pas le signal d'arrêt ; perdre le calme pourrait l'être. L'image de la main aide à voir la différence : être fatigué d'avoir continué, ou parce qu'on presse. Ces sources parlent surtout de la libération ; Mizner évoque aussi le travail, mais ne dit pas combien d'heures tenir.
+**Interprétation.** Ces passages se complètent : les uns disent jusqu'où aller, les autres comment. Viriya continue, khanti accepte la fatigue sans aversion, upekkhā garde l'esprit égal, adhiṭṭhāna garde « calmement et simplement ». Un corps fatigué n'est donc pas le signal d'arrêt. Un esprit qui s'endort ou perd le goût de tout en est un : c'est le moment de se reposer. Le calme perdu demande d'abord de regarder ; s'arrêter vient ensuite, et cette règle d'arrêt est de l'agent, pas de Mizner. Ces sources parlent surtout de méditation et de libération ; aucune ne dit combien d'heures travailler.
 
 ## 6. La nuit des agents
 
@@ -127,23 +132,23 @@ Les quatre demeures divines : **mettā**, karuṇā (la compassion), **muditā**
 
 Et Xavier garde une part de l'ouvrage en main : les heures de la nuit ne cultivent rien à sa place, puisque les pāramī se construisent en faisant (section 2).
 
-**Qu'est-ce qui empêche la nuit de trop produire ?** Les textes ne donnent pas de règle pour cela. *Interprétation :* la résolution du soir suffit. « Simplement » veut dire une question lancée à la main, que Xavier a envie de lire le lendemain. Le lendemain, il lit avant de relancer. Si la lecture attend, la nuit se repose aussi. Mizner décrit l'esprit « always looking for something new », à qui il propose de se poser sur un objet très ordinaire, le souffle (*Culture Of The Noble Ones*, 04:47) : relancer avant d'avoir lu pourrait y ressembler. Pas de file, pas de compteur, pas d'usine.
+**Qu'est-ce qui empêche la nuit de trop produire ?** Les textes ne donnent pas de règle pour cela. *Interprétation :* la résolution du soir suffit. « Simplement » veut dire une question lancée à la main, que Xavier a envie de lire le lendemain. Le lendemain, il lit avant de relancer. Si la lecture attend, la nuit se repose aussi. Mizner dit à ceux qui changent sans cesse de méthode : « The wrong meditation method is the next one. That is the monkey wanting the next thing all the time. » (*Talk About My Path*, 18:31) : relancer avant d'avoir lu pourrait y ressembler. Pas de file, pas de compteur, pas d'usine.
 
 ## 7. Deux gestes proposés
 
 Interprétation de l'agent, à décider par Xavier. Les oublier n'est pas une faute.
 
-1. **Avant d'ouvrir ou de relancer, se rappeler la résolution :** simplement, proprement, calmement. Le soir, elle vaut pour ce qu'on confie aux agents : seulement ce qu'on lira. On peut continuer fatigué ; quand le calme est perdu, on s'arrête.
+1. **Avant d'ouvrir ou de relancer, se rappeler la résolution :** simplement, proprement, calmement. Le soir, elle vaut pour ce qu'on confie aux agents : seulement ce qu'on lira. On peut continuer fatigué tant que l'esprit reste clair ; s'il s'endort, on se repose. Quand le calme est perdu, on regarde et on se détend d'abord ; s'il ne revient pas, on s'arrête.
 2. **En écrivant une note née du travail d'un autre, le nommer et dire ce qu'on y apprécie,** en quelques mots. C'est muditā rendue visible. Cela vaut aussi quand un agent a trouvé la source.
 
 **Ce que les desana apportent pour en décider** (*interprétation*) :
 
-- *Pour le premier.* Mizner conseille de voir l'irritation quand elle monte, puis de la lâcher : « See, know, let go » (*Culture Of The Noble Ones*, 17:15). On pourrait donc essayer cela avant de s'arrêter. Et comme manquer à son intention affaiblit la vérité, mieux vaut une résolution modeste. L'oublier n'est pas la trahir : cette distinction est de l'agent.
-- *Pour les deux.* Un geste fait « just out of following the external ritual » n'apporte rien (*Hapiness and Rapture*, 14:29), et « Habit is our enemy » (*Culture Of The Noble Ones*, 35:52). Mieux vaut sauter le geste que le faire machinalement.
+- *Pour le premier.* Voir l'irritation tôt, puis la lâcher : « See, know, let go » (*Culture Of The Noble Ones*, 17:15). Et comme manquer à son intention affaiblit la vérité, mieux vaut une résolution modeste. L'oublier n'est pas la trahir : cette distinction est de l'agent.
+- *Pour les deux.* Un geste fait « just out of following the external ritual » n'apporte rien (*Hapiness and Rapture*, 14:29). « Habit is our enemy » vise l'automatisme (*Culture Of The Noble Ones*, 35:37), pas la répétition : ailleurs, il demande de créer peu à peu « a new habit » (*Me and Mine*, 37:03) et de se fixer une routine, qui montre nos goûts et nos dégoûts (*Relaxation*, 21:50). Un geste devenu machinal se refait donc avec attention ; le manque d'envie n'est pas une raison de le sauter.
 
 ## Limites
 
-- Six desana d'Adam Mizner ont été lues en entier, dans une transcription automatique privée, relue, et non dans un texte publié. Les citations peuvent donc différer un peu de l'[enregistrement][desana], et les passages douteux ne sont pas cités. Ses autres desana n'ont pas été lues pour cette note.
+- Les 23 desana d'Adam Mizner ont été lues en entier, dans une transcription automatique privée, relue, et non dans un texte publié. Les citations peuvent donc différer un peu de l'[enregistrement][desana], et les passages douteux ne sont pas cités. Un repère de temps peut être celui du paragraphe. Seules quelques-unes parlent des pāramī par leur nom : *Paramita*, *Foundation for the Path* et *Culture Of The Noble Ones* surtout.
 - Les livres de Jamnian sont en traduction anglaise, lus aux passages utiles et non en entier. Le thaï n'a pas été vérifié. Les pages sont celles imprimées.
 - Les suttas cités sont lus dans la traduction de Bhikkhu Sujato, avec le pāli en regard ; pour *vīriyasamathaṁ*, d'autres traductions diffèrent.
 - Le cadre est le Theravāda, par choix : les six pāramitā du Mahāyāna sont laissées de côté.
@@ -155,7 +160,7 @@ Interprétation de l'agent, à décider par Xavier. Les oublier n'est pas une fa
 - Dhammapāla, [*A Treatise on the Paramis*][dhp], trad. Bhikkhu Bodhi, sections iii, v, vi et xii.
 - Luang Por Jamnian, [*The Path Toward Nibbana*][ptn], 2020, p. 87-92 ; [*Under the Bodhi Tree*][ubt], 2013, p. 18-19 (texte lu par OCR).
 - [*Illuminated by Love*][ibl], 2016, p. 129-130.
-- Adam Mizner, [desana][desana] : *Hapiness and Rapture*, *Paramita*, *Metta Bhavana*, *Purity of Metta*, *Foundation for the Path*, *Culture Of The Noble Ones*.
+- Adam Mizner, les 23 [desana][desana]. Citées : *Anatta*, *Hapiness and Rapture*, *Paramita*, *Nibbana*, *Six Element*, *The World is Aflame*, *Me and Mine*, *Metta Bhavana*, *Samatta Vipassana*, *The 3 Characteristics*, *Purity of Metta*, *Relaxation*, *Foundation for the Path*, *Culture Of The Noble Ones*, *Looking At No Thing Desana*, *Talk About My Path*, *Samatha, Vipassana And The Hindrances*.
 - Buddhaghosa, [*The Path of Purification*][vism] (*Visuddhimagga*), trad. Bhikkhu Ñāṇamoli, chap. III et IX.
 - SuttaCentral, trad. Bhikkhu Sujato : [DN 16][dn16], [MN 22][mn22], [MN 121][mn121], [SN 3.8][sn38], [SN 35.85][sn3585], [Ud 5.1][ud51], [AN 2.5][an25], [AN 2.119][an2], [AN 6.55][sona], [AN 6.63][an663], [MN 19][mn19], [MN 140][mn140], [SN 45.8][sn458], [Snp 1.8][snp] ; [Bv 2][bv2] en pāli.
 
