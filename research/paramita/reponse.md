@@ -4,7 +4,7 @@ Réponse au ticket [#17](https://github.com/xavxyz/zettelkasten/issues/17), 18 d
 
 ## Conclusion
 
-**Décisions de Xavier.** Le cadre est l'enseignement d'Adam Mizner, dans la lignée Theravāda de Luang Por Jamnian : les dix pāramī et les quatre demeures divines, telles que Jamnian les présente. Le mot pour « l'intention » est **adhiṭṭhāna**, la résolution : travailler simplement, proprement et calmement. Avec elle, il garde **khanti** (la patience), **viriya** (l'énergie), **mettā** (la bonté), **muditā** (la joie pour autrui) et **upekkhā** (l'équanimité). Kataññutā, la gratitude, est bonne à connaître mais n'est pas retenue. Sur l'épuisement : « Je suis prêt à aller dans l'épuisement, mais calmement et simplement. »
+**Décisions de Xavier.** Le cadre est l'enseignement d'Adam Mizner, dans la lignée Theravāda de Luang Por Jamnian : les dix pāramī et les quatre demeures divines, telles que Jamnian les présente. Le mot pour « l'intention » est **adhiṭṭhāna**, la résolution : travailler simplement, proprement et calmement. Avec elle, il garde **khanti** (la patience), **viriya** (l'énergie), **mettā** (la bonté), **muditā** (la joie pour autrui) et **upekkhā** (l'équanimité). Kataññutā, la gratitude, est bonne à connaître mais n'est pas retenue. Sur l'épuisement : « Je suis prêt à aller dans l'épuisement, mais calmement et simplement. » Il y ajoute une limite : quand l'esprit s'endort, on se repose.
 
 - **Adhiṭṭhāna** convient : Mizner le traduit justement par « intention ». C'est la résolution qui tient, et « calmement » dit comment la tenir.
 - **Khanti** a sa place devant l'ouvrage : chez Dhammapāla, celui qui est patient et sans agitation persévère dans son travail ; chez Mizner, c'est elle qui fait durer la pratique.
@@ -106,7 +106,7 @@ Les quatre demeures divines : **mettā**, karuṇā (la compassion), **muditā**
 
 ## 5. La patience et l'épuisement
 
-**Décision de Xavier.** « Je suis prêt à aller dans l'épuisement, mais calmement et simplement. »
+**Décision de Xavier.** « Je suis prêt à aller dans l'épuisement, mais calmement et simplement. » Il y ajoute une limite : quand l'esprit s'endort, on se repose.
 
 **Sources.**
 
@@ -136,7 +136,7 @@ Et Xavier garde une part de l'ouvrage en main : les heures de la nuit ne cultive
 
 ## 7. Deux gestes proposés
 
-Interprétation de l'agent, à décider par Xavier. Les oublier n'est pas une faute.
+Formulés par l'agent. Xavier a accepté le premier ; le second reste à décider. Les oublier n'est pas une faute.
 
 1. **Avant d'ouvrir ou de relancer, se rappeler la résolution :** simplement, proprement, calmement. Le soir, elle vaut pour ce qu'on confie aux agents : seulement ce qu'on lira. On peut continuer fatigué tant que l'esprit reste clair ; s'il s'endort, on se repose. Quand le calme est perdu, on regarde et on se détend d'abord ; s'il ne revient pas, on s'arrête.
 2. **En écrivant une note née du travail d'un autre, le nommer et dire ce qu'on y apprécie,** en quelques mots. C'est muditā rendue visible. Cela vaut aussi quand un agent a trouvé la source.
