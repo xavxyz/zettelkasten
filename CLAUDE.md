@@ -7,9 +7,7 @@
 
 ## Corrections
 
-| Rule | Enforced by |
-| --- | --- |
-| A contradiction between sources, or with Xavier's choice, is the agent's interpretation: label it. | Nothing automatic: `research` skill, step 2, then Xavier's review |
+When comparing sources with each other or with Xavier's choices, or when Xavier corrects you, read `docs/agents/corrections.md`.
 
 ## Agent skills
 
