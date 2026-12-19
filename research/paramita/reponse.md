@@ -4,12 +4,12 @@ Réponse au ticket [#17](https://github.com/xavxyz/zettelkasten/issues/17), 18 d
 
 ## Conclusion
 
-**Décisions de Xavier.** Le mot pour « l'intention » est **adhiṭṭhāna**, la résolution : travailler simplement, proprement et calmement. Avec elle, il garde **khanti** (la patience), **viriya** (l'énergie), **mettā** (la bonté) et **muditā** (la joie pour autrui). Kataññutā, la gratitude, est bonne à connaître mais n'est pas retenue. Sur l'épuisement : « Je suis prêt à aller dans l'épuisement, mais calmement et simplement. »
+**Décisions de Xavier.** Le cadre est l'enseignement d'Adam Mizner, dans la lignée Theravāda de Luang Por Jamnian : les dix pāramī et les quatre demeures divines, telles que Jamnian les présente. Le mot pour « l'intention » est **adhiṭṭhāna**, la résolution : travailler simplement, proprement et calmement. Avec elle, il garde **khanti** (la patience), **viriya** (l'énergie), **mettā** (la bonté), **muditā** (la joie pour autrui) et **upekkhā** (l'équanimité). Kataññutā, la gratitude, est bonne à connaître mais n'est pas retenue. Sur l'épuisement : « Je suis prêt à aller dans l'épuisement, mais calmement et simplement. »
 
 - **Adhiṭṭhāna** convient : c'est la résolution qui tient, et « calmement » dit comment la tenir.
 - **Khanti** a sa place devant l'ouvrage : chez Dhammapāla, celui qui est patient et sans agitation persévère dans son travail.
-- **L'épuisement et le calme** vont ensemble dans les sources lues : on peut persister épuisé, sans perdre le calme.
-- **Mettā envers soi** a sa place dans la tradition, mais commencer par soi vient du commentaire, pas des suttas lus. Elle va à des êtres, pas à une note : on est bon envers celui qui écrit.
+- **Upekkhā** est le mot pour « calmement » dans l'épuisement : on peut persister épuisé, sans perdre le calme. Elle est à la fois une pāramī et une demeure divine, et accompagne les trois autres demeures.
+- **Mettā envers soi** a toute sa place : chez Jamnian, elle va à soi et aux autres. Elle va à des êtres, pas à une note : on est bon envers celui qui écrit.
 - **Suññatā** dit que la note n'est ni moi ni à moi. Cela aide à la jeter sans se blesser. Cela ne dit pas qu'elle est sans importance.
 - La nuit des agents peut porter les essais, pas la patience : celle-ci reste à celui qui relance, attend et relit.
 
@@ -33,24 +33,40 @@ Dans ce document, **Sources** rapporte les textes. **Interprétation** est de l'
 
 Les deux autres mots : cetanā est l'intention présente dans tout acte ([AN 6.63][an663]) ; sammā-saṅkappa, la direction juste de la pensée ([SN 45.8][sn458]).
 
-## 2. Où se rangent les autres qualités
+## 2. Le cadre : dix pāramī et quatre demeures divines
 
-| Qualité | Dix pāramī | Six pāramitā | Quatre demeures divines |
-|---|---|---|---|
-| Khanti, patience | oui | oui | non |
-| Adhiṭṭhāna, résolution | oui | non | non |
-| Mettā, bonté | oui | non | oui |
-| Muditā, joie pour autrui | **non** | non | oui |
-| Kataññutā, gratitude | non | non | non |
+**Sources.** Les deux listes de [Jamnian][ptn] (p. 87-92). Chaque pāramī a trois degrés : ordinaire, supérieur, suprême.
 
-Les dix et les six viennent de [Dhammapāla][dhp] (iii et xii), les quatre de [Jamnian][ptn] (p. 91-92).
+| | Pāramī | Ce qu'en dit Jamnian, en bref |
+|---|---|---|
+| 1 | Dāna, générosité | donner sans attente ; coupe l'avidité |
+| 2 | Sīla, moralité | ne nuire à personne, soi compris |
+| 3 | Nekkhamma, renoncement | lâcher les plaisirs des sens, même sans vie monastique |
+| 4 | Paññā, sagesse | coupe l'ignorance |
+| 5 | **Viriya**, énergie | coupe la paresse ; persévérer malgré la fatigue |
+| 6 | **Khanti**, patience | ne pas être affecté par les conditions, quelles qu'elles soient |
+| 7 | Sacca, vérité | voir la vérité de la nature |
+| 8 | **Adhiṭṭhāna**, résolution | donne à l'esprit une énergie qui le soutient |
+| 9 | **Mettā**, bonté | vouloir le bien de soi et des autres ; apporte le calme |
+| 10 | **Upekkhā**, équanimité | rester neutre, sans rancune ; au degré suprême, la douleur et l'inconfort n'affectent plus l'esprit |
 
-- **Khanti** est d'abord la patience devant ce qui blesse : « the endurance of harm imposed by beings and formations » ([Dhammapāla][dhp], v). Jamnian la traduit par « Tolerance », face au désaccord et à la critique (p. 89). Elle porte aussi l'ouvrage : Dhammapāla la place juste après l'énergie, dont elle est l'ornement, car « one who is patient and free from restlessness perseveres in his work » (v). *Interprétation :* rester devant l'ouvrage sans forcer ni se hâter, l'usage que Xavier pressentait, en est proche. Elle convient aussi pour accueillir un essai raté ou une attente sans s'irriter.
+Les quatre demeures divines : **mettā**, karuṇā (la compassion), **muditā** et **upekkhā**. En gras, les qualités gardées par Xavier.
+
+**Chez Adam Mizner.** Repères tirés de l'index de Xavier, non réécoutés :
+
+- *Paramita* : les pāramī comme un grenier d'énergie à remplir (03:58, 09:12), à trois niveaux (07:18), et hors du coussin (21:59).
+- *Foundation for the Path* : les pāramī comme soutien du chemin, son « carburant » (00:24), puis les dix, de dāna à upekkhā (à partir de 03:12) ; adhiṭṭhāna et sacca dans le travail du qi (57:04, 58:03).
+- *Hapiness and Rapture* : l'indifférence, ou l'équanimité forcée, comme ennemi proche (10:27).
+- *Culture Of The Noble Ones* : entraîner une pāramī par an (vers 24:22).
+
+**Les qualités gardées.**
+
+- **Khanti** est la patience devant ce qui blesse : « To not be affected by any conditions at any given moment » ([Jamnian][ptn], p. 89). Elle porte aussi l'ouvrage : Dhammapāla la place juste après l'énergie, dont elle est l'ornement, car « one who is patient and free from restlessness perseveres in his work » ([traité][dhp], v). *Interprétation :* rester devant l'ouvrage sans forcer ni se hâter, l'usage que Xavier pressentait, en est proche. Elle convient aussi pour accueillir un essai raté ou une attente sans s'irriter.
+- **Upekkhā** est « a balanced state of mind » ([Jamnian][ptn], p. 92). Les trois autres demeures gardent l'esprit droit quand elles sont « accompanied by equanimity » (p. 92). *Interprétation :* c'est elle qui permet de garder ou de jeter une note avec le même calme.
 - **Muditā** : être heureux des bienfaits que d'autres reçoivent pour leurs actes justes, sans jalousie ([Jamnian][ptn], p. 91). *Interprétation :* l'usage de Xavier, apprécier l'œuvre de ceux qui l'ont précédé, en est proche.
 - **Mettā** veut le bien de l'autre et de soi, « without expecting anything in return » ([Jamnian][ptn], p. 91). Voir la section 3.
-- **Kataññutā**, non retenue, est le mot exact pour le merci : « one who is grateful and thankful », *kataññū katavedī* ([AN 2.119][an2]).
 
-Parmi les autres pāramī, une seule sert directement ici : **sacca**, la vérité, pour dire de qui vient une idée.
+**Sacca**, la vérité, peut aussi servir ici (*interprétation*) : dire de qui vient une idée. Kataññutā, la gratitude, est hors des deux listes ; c'est le mot exact pour le merci, « one who is grateful and thankful » ([AN 2.119][an2]).
 
 ## 3. Mettā envers soi
 
@@ -88,11 +104,11 @@ Parmi les autres pāramī, une seule sert directement ici : **sacca**, la vérit
 **Sources.**
 
 - *Persister épuisé.* Jamnian écrit que persister « while feeling distressed and burned-out », jusqu'au bout, fait grandir viriya ([*Under the Bodhi Tree*][ubt], p. 19), et « Persevere despite feeling exhausted » ([*Path*][ptn], p. 89). Le Bouddha d'[AN 2.5][an25] accepte que sa chair se dessèche plutôt que de cesser l'effort.
-- *Sans perdre le calme.* Dans le même passage, endurer ce qui est désagréable « without losing calm » fait grandir upekkhā, l'équanimité ([*Under the Bodhi Tree*][ubt], p. 18-19). Le degré suprême de khanti est de dépasser les sensations pénibles du corps et de l'esprit en lâchant l'attachement ([*Path*][ptn], p. 89).
+- *Sans perdre le calme.* Dans le même passage, endurer ce qui est désagréable « without losing calm » fait grandir upekkhā, l'équanimité ([*Under the Bodhi Tree*][ubt], p. 18-19). À son degré suprême, « aches, pain, discomfort » n'affectent plus l'esprit ([*Path*][ptn], p. 90). Le degré suprême de khanti est de dépasser les sensations pénibles du corps et de l'esprit en lâchant l'attachement ([*Path*][ptn], p. 89).
 - *Sans forcer.* L'effort, facteur d'éveil, « does not involve straining oneself » : c'est une persistance continue, sans s'identifier à celui qui la fait ([*Illuminated by Love*][ibl], p. 129). Trop forte, l'énergie mène à l'agitation ; trop lâche, à la paresse ([AN 6.55][sona]).
 - *Le corps compte.* Réfléchir trop longtemps, même à de bonnes pensées, fatigue le corps, et l'esprit se tend ; le Bouddha apaise alors son esprit ([MN 19][mn19]).
 
-**Interprétation.** Ces passages se complètent : les uns disent jusqu'où aller, les autres comment. C'est ce que dit la phrase de Xavier. Viriya continue, khanti accepte la fatigue sans aversion, adhiṭṭhāna garde « calmement et simplement ». L'épuisement n'est donc pas le signal d'arrêt ; perdre le calme pourrait l'être. Ces textes parlent de la libération, pas d'un métier.
+**Interprétation.** Ces passages se complètent : les uns disent jusqu'où aller, les autres comment. C'est ce que dit la phrase de Xavier. Viriya continue, khanti accepte la fatigue sans aversion, upekkhā garde l'esprit égal, adhiṭṭhāna garde « calmement et simplement ». L'épuisement n'est donc pas le signal d'arrêt ; perdre le calme pourrait l'être. Ces textes parlent de la libération, pas d'un métier.
 
 ## 6. La nuit des agents
 
@@ -116,17 +132,17 @@ Interprétation de l'agent, à décider par Xavier. Les oublier n'est pas une fa
 
 ## Limites
 
-- **Les desana d'Adam Mizner n'ont pas été écoutées.** « Paramita », « Metta Bhavana », « Purity of Metta » et « Foundation for the Path » sont [en ligne][desana], mais je ne peux pas écouter l'audio et je n'ai pas trouvé de transcription publiée. Rien ici ne leur est attribué.
+- **Les desana d'Adam Mizner n'ont pas été relues mot à mot.** Elles sont [en ligne][desana] ; les repères donnés viennent de l'index de Xavier, et aucune phrase n'est citée. À compléter depuis leurs transcriptions.
 - Les livres de Jamnian sont en traduction anglaise, lus aux passages utiles et non en entier. Le thaï n'a pas été vérifié. Les pages sont celles imprimées.
 - Les suttas cités sont lus dans la traduction de Bhikkhu Sujato, avec le pāli en regard ; pour *vīriyasamathaṁ*, d'autres traductions diffèrent.
-- Aucun texte du Mahāyāna n'a été lu : la liste des six pāramitā vient de Dhammapāla, et suññatā est prise ici au sens du Theravāda.
+- Le cadre est le Theravāda, par choix : les six pāramitā du Mahāyāna sont laissées de côté.
 - Je n'ai pas parcouru tout le canon. Que les suttas ne demandent pas de commencer mettā par soi repose sur les textes cités et sur la remarque de Buddhaghosa.
 - Appliquer ces mots au travail et aux agents est un saut. Dans les sources, ils servent l'éveil.
 
 ## Sources
 
 - Dhammapāla, [*A Treatise on the Paramis*][dhp], trad. Bhikkhu Bodhi, sections iii, v, vi et xii.
-- Luang Por Jamnian, [*The Path Toward Nibbana*][ptn], 2020, p. 87-92 ; [*Under the Bodhi Tree*][ubt], 2013, p. 18-19.
+- Luang Por Jamnian, [*The Path Toward Nibbana*][ptn], 2020, p. 87-92 ; [*Under the Bodhi Tree*][ubt], 2013, p. 18-19 (texte lu par OCR).
 - [*Illuminated by Love*][ibl], 2016, p. 129-130.
 - Buddhaghosa, [*The Path of Purification*][vism] (*Visuddhimagga*), trad. Bhikkhu Ñāṇamoli, chap. III et IX.
 - SuttaCentral, trad. Bhikkhu Sujato : [DN 16][dn16], [MN 22][mn22], [MN 121][mn121], [SN 3.8][sn38], [SN 35.85][sn3585], [Ud 5.1][ud51], [AN 2.5][an25], [AN 2.119][an2], [AN 6.55][sona], [AN 6.63][an663], [MN 19][mn19], [MN 140][mn140], [SN 45.8][sn458], [Snp 1.8][snp] ; [Bv 2][bv2] en pāli.
