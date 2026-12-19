@@ -5,6 +5,12 @@
 - **Public repo**, issues and branches included: nothing about students, private repos or other people's lives. Reword ideas from paid courses and name the source.
 - Notes, issues and research in French, quotes in their source's language. Agent docs and skills in English.
 
+## Corrections
+
+| Rule | Enforced by |
+| --- | --- |
+| A contradiction between sources, or with Xavier's choice, is the agent's interpretation: label it. | Nothing automatic: `research` skill, step 2, then Xavier's review |
+
 ## Agent skills
 
 ### Issue tracker
