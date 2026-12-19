@@ -1,12 +1,14 @@
 # Adhiṭṭhāna : travailler simplement, proprement, calmement
 
-Réponse au ticket [#17](https://github.com/xavxyz/zettelkasten/issues/17), 18 décembre 2026, révisée le même jour.
+Réponse au ticket [#17](https://github.com/xavxyz/zettelkasten/issues/17), 18 décembre 2026, révisée le 19.
 
 ## Conclusion
 
-**Décisions de Xavier.** Le mot pour « l'intention » est **adhiṭṭhāna**, la résolution : travailler simplement, proprement et calmement. Avec elle, il garde **viriya** (l'énergie), **mettā** (la bonté) et **muditā** (la joie pour autrui). Kataññutā, la gratitude, est bonne à connaître mais n'est pas retenue.
+**Décisions de Xavier.** Le mot pour « l'intention » est **adhiṭṭhāna**, la résolution : travailler simplement, proprement et calmement. Avec elle, il garde **khanti** (la patience), **viriya** (l'énergie), **mettā** (la bonté) et **muditā** (la joie pour autrui). Kataññutā, la gratitude, est bonne à connaître mais n'est pas retenue. Sur l'épuisement : « Je suis prêt à aller dans l'épuisement, mais calmement et simplement. »
 
-- **Adhiṭṭhāna** convient, à condition de garder le « calmement » : dans les sources, elle va aussi jusqu'au sacrifice de sa vie, et peut justifier les douze heures autant que les éviter.
+- **Adhiṭṭhāna** convient : c'est la résolution qui tient, et « calmement » dit comment la tenir.
+- **Khanti** a sa place devant l'ouvrage : chez Dhammapāla, celui qui est patient et sans agitation persévère dans son travail.
+- **L'épuisement et le calme** vont ensemble dans les sources lues : on peut persister épuisé, sans perdre le calme.
 - **Mettā envers soi** a sa place dans la tradition, mais commencer par soi vient du commentaire, pas des suttas lus. Elle va à des êtres, pas à une note : on est bon envers celui qui écrit.
 - **Suññatā** dit que la note n'est ni moi ni à moi. Cela aide à la jeter sans se blesser. Cela ne dit pas qu'elle est sans importance.
 - La nuit des agents peut porter les essais, pas la patience : celle-ci reste à celui qui relance, attend et relit.
@@ -23,10 +25,10 @@ Dans ce document, **Sources** rapporte les textes. **Interprétation** est de l'
 - À Soṇa, découragé malgré ses efforts, le Bouddha parle d'un luth : ni trop tendu, ni trop lâche. Puis il lui dit : « vīriyasamathaṁ adhiṭṭhaha », « you should focus on energy and serenity » ([AN 6.55][sona]). C'est le verbe de la même famille qu'adhiṭṭhāna.
 - La paix (upasama) est l'un des quatre adhiṭṭhāna de [MN 140][mn140], où le mot est traduit par « foundations ».
 
-**Ce qui ne colle pas à cet usage.**
+**Interprétation : ce que cet usage emprunte.**
 
 - Dans ces textes, on se résout à un but, l'éveil, souvent pour le bien des autres. Xavier se résout à une manière de travailler. C'est un emprunt.
-- Le degré suprême, chez Jamnian, va « even to the point of sacrificing one's own life » (p. 90). Ce n'est pas 從容.
+- Le degré suprême, chez Jamnian, va « even to the point of sacrificing one's own life » (p. 90). Xavier n'en demande pas tant.
 - « Simplement, proprement, calmement » n'est pas une formule des sources. La plus proche que j'aie trouvée est dans le *Mettā Sutta* : « unbusied, living lightly, alert, with senses calmed » ([Snp 1.8][snp]).
 
 Les deux autres mots : cetanā est l'intention présente dans tout acte ([AN 6.63][an663]) ; sammā-saṅkappa, la direction juste de la pensée ([SN 45.8][sn458]).
@@ -43,7 +45,7 @@ Les deux autres mots : cetanā est l'intention présente dans tout acte ([AN 6.6
 
 Les dix et les six viennent de [Dhammapāla][dhp] (iii et xii), les quatre de [Jamnian][ptn] (p. 91-92).
 
-- **Khanti** est d'abord la patience devant ce qui blesse : « the endurance of harm imposed by beings and formations » ([Dhammapāla][dhp], v). Jamnian la traduit par « Tolerance », face au désaccord et à la critique (p. 89). Rester devant l'ouvrage relève plutôt de viriya, l'énergie. *Interprétation :* khanti convient pour accueillir un essai raté ou une attente sans s'irriter.
+- **Khanti** est d'abord la patience devant ce qui blesse : « the endurance of harm imposed by beings and formations » ([Dhammapāla][dhp], v). Jamnian la traduit par « Tolerance », face au désaccord et à la critique (p. 89). Elle porte aussi l'ouvrage : Dhammapāla la place juste après l'énergie, dont elle est l'ornement, car « one who is patient and free from restlessness perseveres in his work » (v). *Interprétation :* rester devant l'ouvrage sans forcer ni se hâter, l'usage que Xavier pressentait, en est proche. Elle convient aussi pour accueillir un essai raté ou une attente sans s'irriter.
 - **Muditā** : être heureux des bienfaits que d'autres reçoivent pour leurs actes justes, sans jalousie ([Jamnian][ptn], p. 91). *Interprétation :* l'usage de Xavier, apprécier l'œuvre de ceux qui l'ont précédé, en est proche.
 - **Mettā** veut le bien de l'autre et de soi, « without expecting anything in return » ([Jamnian][ptn], p. 91). Voir la section 3.
 - **Kataññutā**, non retenue, est le mot exact pour le merci : « one who is grateful and thankful », *kataññū katavedī* ([AN 2.119][an2]).
@@ -71,7 +73,7 @@ Parmi les autres pāramī, une seule sert directement ici : **sacca**, la vérit
 
 **Ce qui soutient « jetable ».** Le radeau est fait « for crossing over, not for holding on » : une fois passé, on le laisse. Et quand on brûle les branches du bois voisin, personne ne se croit brûlé ([MN 22][mn22]).
 
-**Ce qui contredit « ce n'est pas grave », pris au sens d'indifférent.**
+**Ce que les textes disent du soin.**
 
 - Le radeau sert d'abord. On le construit, on pagaie, et on reconnaît qu'il a été « very helpful » ([MN 22][mn22]).
 - L'équanimité a pour ennemi proche l'« equanimity of unknowing », qui ignore défauts et qualités ([Vism IX, 101][vism], p. 313).
@@ -81,14 +83,16 @@ Parmi les autres pāramī, une seule sert directement ici : **sacca**, la vérit
 
 ## 5. La patience et l'épuisement
 
-**Les sources ne sont pas d'accord entre elles.**
+**Décision de Xavier.** « Je suis prêt à aller dans l'épuisement, mais calmement et simplement. »
 
-- *Pour la mesure.* « When energy is too forceful it leads to restlessness. When energy is too slack it leads to laziness » ([AN 6.55][sona]). Réfléchir trop longtemps fatigue, même à de bonnes pensées ([MN 19][mn19]). Dans un autre livre, Jamnian dit que l'effort, facteur d'éveil, « does not involve straining oneself » ([*Illuminated by Love*][ibl], p. 129).
-- *Contre l'usage de Xavier.* Jamnian loue celui qui continue « while feeling distressed and burned-out » ([*Under the Bodhi Tree*][ubt], p. 19), et écrit « Persevere despite feeling exhausted » ([*Path*][ptn], p. 89). Le Bouddha d'[AN 2.5][an25] accepte que sa chair se dessèche plutôt que de cesser l'effort.
+**Sources.**
 
-Ces passages parlent de la libération, pas d'un métier. Mais on ne peut pas dire que « les pāramī » interdisent de s'épuiser.
+- *Persister épuisé.* Jamnian écrit que persister « while feeling distressed and burned-out », jusqu'au bout, fait grandir viriya ([*Under the Bodhi Tree*][ubt], p. 19), et « Persevere despite feeling exhausted » ([*Path*][ptn], p. 89). Le Bouddha d'[AN 2.5][an25] accepte que sa chair se dessèche plutôt que de cesser l'effort.
+- *Sans perdre le calme.* Dans le même passage, endurer ce qui est désagréable « without losing calm » fait grandir upekkhā, l'équanimité ([*Under the Bodhi Tree*][ubt], p. 18-19). Le degré suprême de khanti est de dépasser les sensations pénibles du corps et de l'esprit en lâchant l'attachement ([*Path*][ptn], p. 89).
+- *Sans forcer.* L'effort, facteur d'éveil, « does not involve straining oneself » : c'est une persistance continue, sans s'identifier à celui qui la fait ([*Illuminated by Love*][ibl], p. 129). Trop forte, l'énergie mène à l'agitation ; trop lâche, à la paresse ([AN 6.55][sona]).
+- *Le corps compte.* Réfléchir trop longtemps, même à de bonnes pensées, fatigue le corps, et l'esprit se tend ; le Bouddha apaise alors son esprit ([MN 19][mn19]).
 
-**Interprétation.** Khanti accepte une difficulté sans aversion ; elle n'oblige pas à ajouter des heures. Le signe de la limite serait simple : quand le travail n'est plus calme, la résolution n'est plus tenue. On s'arrête, on n'a pas échoué.
+**Interprétation.** Ces passages se complètent : les uns disent jusqu'où aller, les autres comment. C'est ce que dit la phrase de Xavier. Viriya continue, khanti accepte la fatigue sans aversion, adhiṭṭhāna garde « calmement et simplement ». L'épuisement n'est donc pas le signal d'arrêt ; perdre le calme pourrait l'être. Ces textes parlent de la libération, pas d'un métier.
 
 ## 6. La nuit des agents
 
@@ -107,7 +111,7 @@ Et Xavier garde une part de l'ouvrage en main : les heures de la nuit ne cultive
 
 Interprétation de l'agent, à décider par Xavier. Les oublier n'est pas une faute.
 
-1. **Avant d'ouvrir ou de relancer, se rappeler la résolution :** simplement, proprement, calmement. Le soir, elle vaut pour ce qu'on confie aux agents : seulement ce qu'on lira. Quand elle ne tient plus, on s'arrête.
+1. **Avant d'ouvrir ou de relancer, se rappeler la résolution :** simplement, proprement, calmement. Le soir, elle vaut pour ce qu'on confie aux agents : seulement ce qu'on lira. On peut continuer fatigué ; quand le calme est perdu, on s'arrête.
 2. **En écrivant une note née du travail d'un autre, le nommer et dire ce qu'on y apprécie,** en quelques mots. C'est muditā rendue visible. Cela vaut aussi quand un agent a trouvé la source.
 
 ## Limites
