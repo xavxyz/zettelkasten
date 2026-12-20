@@ -15,6 +15,8 @@ Write it in French, one file per note, with the idea as the title:
 ```markdown
 # <the idea, as a sentence>
 
+**Départ** : <Xavier's sentence in quotes, or Xavier's recorded decision, with its link>
+
 **La source dit** : <quote or summary> *(<author, link, how it was read>)*
 
 **L'agent en déduit** : <the agent's interpretation>
@@ -32,6 +34,7 @@ Write it in French, one file per note, with the idea as the title:
 
 Read them before drafting, and check the note against them before showing it.
 
+- **Start from Xavier.** When there is no sentence from Xavier yet, however rough, and no recorded decision. Ask for one, and don't draft. Then look for what supports it and what contradicts it. Suggest subjects only when Xavier asks.
 - **One idea per note.** When the title needs an "and". Split it into two notes.
 - **The title states the idea.** When the title only names a topic. Make it a sentence one can agree with or dispute.
 - **Develop the idea.** When a note only states its idea. Explain it, with an example or a limit, in up to 5 minutes of reading.
