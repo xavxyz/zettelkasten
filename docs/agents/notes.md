@@ -1,0 +1,61 @@
+# Notes
+
+How an agent drafts a note, and how Xavier reviews it.
+
+## Where things live
+
+- `notes/`: notes Xavier kept, on `main`.
+- `brouillons/`: the agent's drafts. A draft moves to `notes/` only when Xavier keeps it.
+- Research stays on its own `research/<name>` branch.
+
+## Form of a note
+
+Write it in French, one file per note, with the idea as the title:
+
+```markdown
+# <the idea, as a sentence>
+
+**La source dit** : <quote or summary> *(<author, link, how it was read>)*
+
+**L'agent en déduit** : <the agent's interpretation>
+
+**Lien** : *<other note>*, parce que <reason>
+
+**Xavier** : je la garde parce que…
+```
+
+## Drafting principles
+
+Read them before drafting, and check the note against them before showing it.
+
+- **One idea per note.** When the title needs an "and". Split it into two notes.
+- **The title states the idea.** When the title only names a topic. Make it a sentence one can agree with or dispute.
+- **Separate the voices.** When a note mixes a source and a deduction. Say what the source says, then what the agent deduces.
+- **Hear the tone.** When a source is funny or ironic. Don't turn it into a claim.
+- **Say why the link exists.** When linking two notes. Give the reason in one sentence, or drop the link.
+- **Subtract before you add.** When revising a note. Look first for what can go.
+- **Delegate the weight, keep the judgment.** When the note is ready for review. Leave Xavier's line empty: the agent never fills it in.
+
+## Review
+
+- Show one draft at a time, when Xavier asks. Keep no count and send no reminder.
+- Xavier keeps it, corrects it in a sentence, rewords it or throws it away. Throwing one away unread is fine.
+- After a night, when Xavier opens the box again, first show the note kept the day before. If nothing bothers Xavier, it is finished.
+
+## Lever
+
+When a project needs a note, open an issue in that project's repo, linking the note. Project details stay there, and the public note never names a private repo.
+
+```markdown
+**Question du projet** : <what the project has to decide>
+
+**Notes** : <links to the notes used>
+
+**Xavier** : <Xavier's own words on the use>
+
+**Piste de l'agent** : <a proposal>
+
+**Après l'essai** : à remplir
+```
+
+If the trial corrects the idea, revise the note.
