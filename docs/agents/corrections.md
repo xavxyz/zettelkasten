@@ -6,6 +6,8 @@ Rules that came out of Xavier correcting an agent, each with what enforces it.
 | --- | --- |
 | A contradiction between sources, or with Xavier's choice, is the agent's interpretation: label it. | Nothing automatic: `research` skill, step 2, then Xavier's review |
 | Check a source's tone before using it as a claim: a joke or irony is not a position to compare with others. | Nothing automatic: Xavier's review |
+| Develop a note's idea, up to 5 minutes of reading: do not compress it to keep it short. | Nothing automatic: `docs/agents/notes.md`, "Develop the idea", then Xavier's review |
+| Link a note to our research before Xavier keeps it. | Nothing automatic: `docs/agents/notes.md`, Review, then Xavier's review |
 
 ## Recording a correction
 

@@ -21,6 +21,10 @@ Write it in French, one file per note, with the idea as the title:
 
 **Lien** : *<other note>*, parce que <reason>
 
+**Recherche**, rapprochée par l'agent :
+- Appuie : [<passage>](<commit permalink to the lines>), parce que <reason, naming who says it>
+- Nuance : [<passage>](<commit permalink to the lines>), parce que <reason, naming who says it>
+
 **Xavier** : je la garde parce que…
 ```
 
@@ -30,6 +34,8 @@ Read them before drafting, and check the note against them before showing it.
 
 - **One idea per note.** When the title needs an "and". Split it into two notes.
 - **The title states the idea.** When the title only names a topic. Make it a sentence one can agree with or dispute.
+- **Develop the idea.** When a note only states its idea. Explain it, with an example or a limit, in up to 5 minutes of reading.
+- **Quote the person, not the summary.** When a source reports someone else. Find their own words, or write "rapporté par".
 - **Separate the voices.** When a note mixes a source and a deduction. Say what the source says, then what the agent deduces.
 - **Hear the tone.** When a source is funny or ironic. Don't turn it into a claim.
 - **Say why the link exists.** When linking two notes. Give the reason in one sentence, or drop the link.
@@ -39,6 +45,7 @@ Read them before drafting, and check the note against them before showing it.
 ## Review
 
 - Show one draft at a time, when Xavier asks. Keep no count and send no reminder.
+- A note needs at least one link to our research before Xavier can keep it.
 - Xavier keeps it, corrects it in a sentence, rewords it or throws it away. Throwing one away unread is fine.
 - After a night, when Xavier opens the box again, first show the note kept the day before. If nothing bothers Xavier, it is finished.
 
