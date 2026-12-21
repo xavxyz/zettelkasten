@@ -26,4 +26,4 @@ Ces sources parlent surtout de méditation et de libération. Aucune ne dit comb
 - Appuie : [La patience et l'épuisement](https://github.com/xavxyz/zettelkasten/blob/795e199e6a0c8ff01e85dde36a24f8b88b37ce0e/research/paramita/reponse.md?plain=1#L107-L122), parce que Jamnian et Mizner s'y complètent : l'un dit jusqu'où aller, l'autre comment, et quand dormir.
 - Nuance : [Se méfier de la fatigue](https://github.com/xavxyz/zettelkasten/blob/ff14343540aff6b0eb78fc4ac0540dd2fc553422/research/george-bokhua-style/reponse.md?plain=1#L187), parce que George Bokhua place la limite plus tôt. Pour lui, la fatigue suffit à fausser le jugement : « you get lazy, you convince yourself that work is good enough ».
 
-**Xavier** : je la garde parce que…
+**Xavier** : je la garde parce que cultiver ainsi viriya et uppekha est une approche solide qui apporte de grands résultats si appliquée correctement. Pas d’outil de mesure : c’est samatha vipassana qui donnent la qualité. Augmentation de la qualité d’attention : je change et donc mes systèmes sont de meilleure qualité, ce qu’Armin dans le talk Software Atelier « pense » finit et actuellement transformable !
