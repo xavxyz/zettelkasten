@@ -1,0 +1,130 @@
+:root {
+  --paper: #faf9f6; --ink: #353431; --grey: #6b6963; --hair: #dddad3; --mark: #eeece5;
+  --serif: Georgia, "Times New Roman", serif;
+  --mono: ui-monospace, "SF Mono", Menlo, monospace;
+  --side: 24px;
+  --left: max(var(--side), env(safe-area-inset-left));
+  --right: max(var(--side), env(safe-area-inset-right));
+  --third: 33.34%;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+html, body { margin: 0; height: 100%; overflow: hidden; background: var(--paper); color: var(--ink); }
+body { font: 19px/1.6 var(--serif); }
+a, #avis button { color: inherit; text-decoration-line: underline; text-decoration-style: dotted; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+button { font: inherit; letter-spacing: inherit; color: inherit; background: none; border: 0; padding: 0; min-height: 44px; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+:focus-visible { outline: 1px dotted var(--ink); outline-offset: 3px; }
+.mono { font: 13px/20px var(--mono); color: var(--grey); }
+
+/* the view: bar, then the register or the sky */
+#vue { position: fixed; inset: 0; height: 100vh; height: 100dvh; display: flex; flex-direction: column; container-type: inline-size; }
+.ouvert #vue { right: auto; width: var(--third); }
+header { display: flex; flex-wrap: wrap; align-items: center; column-gap: 20px; padding: env(safe-area-inset-top) var(--right) 0 var(--left); }
+.ouvert header { padding-right: var(--side); }
+nav, #etats { display: flex; gap: 20px; }
+#etats button { min-width: 44px; }
+nav a { line-height: 44px; text-decoration: none; }
+nav a[aria-current="true"], #etats [aria-pressed="true"] { color: var(--ink); }
+input[type=search] {
+  flex: 1 1 120px; min-width: 0; max-width: 260px; height: 44px; padding: 0; margin-left: auto; order: 1;
+  font: 16px/20px var(--serif); color: var(--ink); background: none; border: 0; border-bottom: 1px solid var(--hair); border-radius: 0;
+  -webkit-appearance: none; appearance: none;
+}
+input[type=search]::placeholder { color: var(--grey); font-style: italic; opacity: 1; }
+input[type=search]:focus { outline: 0; border-bottom-color: var(--ink); }
+#avis { order: 2; flex-basis: 100%; margin: 0; }
+#avis:empty { display: none; }
+
+#registre { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 12px 0 calc(40px + env(safe-area-inset-bottom)); }
+.row { display: grid; grid-template-columns: 90px 1fr auto; column-gap: 20px; align-items: baseline; min-height: 44px; padding: 7px var(--right) 7px var(--left); text-decoration: none; }
+.titre { font-style: italic; line-height: 1.45; overflow-wrap: anywhere; }
+.row:focus-visible { outline-offset: -3px; }
+.row[aria-current="true"] { background: var(--mark); }
+@media (hover: hover) { .row:hover .titre { text-decoration-line: underline; text-decoration-style: dotted; text-decoration-thickness: 1px; text-underline-offset: 4px; } }
+#compte { margin: 16px 0 0; padding: 0 var(--right) 0 var(--left); }
+@container (min-width: 1000px) { .row, #compte { padding-left: calc(50% - 440px); padding-right: calc(50% - 440px); } }
+@container (max-width: 599px) {
+  .row { grid-template-columns: 1fr auto; padding-top: 9px; padding-bottom: 9px; }
+  .titre { grid-row: 2; grid-column: 1 / -1; font-size: 18px; }
+  .mono.etat, .mono.nombres { font-size: 12px; line-height: 16px; }
+  input[type=search] { max-width: none; }
+  #etats { order: 2; }
+}
+
+#sky { position: fixed; inset: 0; width: 100%; height: 100%; touch-action: none; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; outline: 0; visibility: hidden; }
+.constellation #sky { visibility: visible; }
+.constellation #registre { visibility: hidden; }
+.constellation #vue { pointer-events: none; }
+.constellation header, .constellation footer button { pointer-events: auto; }
+.constellation header, .constellation footer { background: var(--paper); }
+footer { display: none; justify-content: space-between; align-items: center; padding: 0 var(--right) env(safe-area-inset-bottom) var(--left); }
+.constellation footer { display: flex; }
+.ouvert footer { padding-right: var(--side); }
+#legende { display: flex; gap: 14px; font-size: 12px; white-space: nowrap; }
+#legende svg { width: 11px; height: 11px; vertical-align: -1px; fill: var(--ink); }
+#legende .anneau { fill: none; stroke: var(--ink); stroke-width: 1.4; }
+
+/* the panel: the right two thirds, or a sheet from the bottom on a phone held upright */
+#panel {
+  position: fixed; top: 0; right: 0; bottom: 0; left: var(--third); padding: 0 var(--right) calc(64px + env(safe-area-inset-bottom)) 40px;
+  overflow-x: hidden; overflow-y: auto; overscroll-behavior: contain; background: var(--paper); border-left: 1px solid var(--hair); outline: 0;
+}
+#barre { position: sticky; top: 0; z-index: 1; display: flex; justify-content: flex-end; gap: 20px; padding-top: env(safe-area-inset-top); background: var(--paper); }
+#barre button { min-width: 44px; }
+[data-action="agrandir"] { display: none; }
+#entete, #autres, #titre, #texte { max-width: 680px; margin-left: auto; margin-right: auto; }
+dl { margin: 0; }
+dl div { display: flex; }
+dt { flex: 0 0 84px; }
+dd { margin: 0; min-width: 0; overflow-wrap: anywhere; }
+#entete a { color: var(--ink); }
+#autres { list-style: none; scroll-margin-top: calc(60px + env(safe-area-inset-top)); margin-top: 16px; margin-bottom: 0; padding: 0; }
+#autres a { display: flex; align-items: center; min-height: 44px; font: italic 17px/24px var(--serif); }
+#titre { font: italic 30px/1.28 var(--serif); margin-top: 32px; margin-bottom: 20px; overflow-wrap: anywhere; }
+#texte { font-size: 19px; line-height: 1.65; overflow-wrap: anywhere; }
+#texte p, #texte ul, #texte ol, #texte blockquote { margin: 0 0 1.1em; }
+#texte ul, #texte ol { padding-left: 1.2em; }
+#texte li { margin-bottom: .5em; }
+#texte blockquote { padding-left: 1.2em; border-left: 1px solid var(--hair); margin-left: 0; }
+#texte img { max-width: 100%; height: auto; }
+#texte pre, #texte table { display: block; max-width: 100%; overflow-x: auto; }
+#texte code { font: .85em var(--mono); }
+
+/* the flow, in the manner of flöde */
+#flux { margin: 20px 0 0; overflow-x: auto; overflow-y: hidden; text-align: center; }
+#flux svg {
+  display: inline-block; vertical-align: top; max-width: none; font-family: var(--serif); fill: #2f2f2f;
+  --_l: #444; --_b: #444; --_s: var(--paper); --_bg: var(--paper); --_r: 5px;
+}
+#flux path, #flux circle, #flux .pele-node rect { stroke: #444; stroke-width: 2px; }
+#flux path[stroke-dasharray] { stroke-dasharray: 5 2; }
+#flux .pele-marker, #flux .depart { fill: var(--paper); stroke-width: 1.5px; stroke-linejoin: round; }
+#flux .pele-edge-label rect { stroke: #444; stroke-width: 1px; stroke-dasharray: 5 2; }
+#flux .pele-edge-label text { font-style: italic; }
+#flux [data-id="n0"] rect { fill: var(--mark); }
+#flux a { text-decoration: none; outline: 0; }
+#flux a:focus-visible rect { fill: var(--mark); }
+@media (hover: hover) { #flux a:hover rect { fill: var(--mark); } }
+
+@media (max-width: 699px) {
+  :root { --side: 16px; }
+  body, #texte { font-size: 18px; }
+  #titre { font-size: 25px; margin-top: 24px; margin-bottom: 14px; }
+  #panel { padding-left: var(--side); }
+}
+@media (max-width: 899px) { #panel { padding-left: 24px; } }
+@media (max-width: 899px) and (max-height: 480px), (orientation: portrait) and (max-width: 699px) {
+  .ouvert #etats, .ouvert #legende { display: none; }
+  .ouvert footer { background: none; position: absolute; right: 0; bottom: 0; }
+}
+@media (orientation: portrait) and (max-width: 699px) {
+  .ouvert #vue { width: auto; right: 0; height: 33.4vh; height: 33.4dvh; }
+  .ouvert #registre { padding-bottom: 12px; }
+  .ouvert footer { padding-bottom: 0; }
+  #panel { top: auto; left: 0; height: 66.6vh; height: 66.6dvh; padding-left: var(--left); border-left: 0; border-top: 1px solid var(--hair); }
+  .grand #panel { height: 100vh; height: 100dvh; border-top: 0; }
+  #barre { justify-content: space-between; padding-top: 0; }
+  .grand #barre { padding-top: env(safe-area-inset-top); }
+  [data-action="agrandir"] { display: block; text-align: left; }
+}

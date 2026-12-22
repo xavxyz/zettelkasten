@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#faf9f6">
+<meta name="format-detection" content="telephone=no">
+<title>Notes</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script defer src="https://cdn.jsdelivr.net/npm/pele@1.13.0/dist/pele.global.js" integrity="sha384-vDPV1LDXGIwjU5/gMUtHbn/WAmwRmOgkQpiq+Rm4d/BPTsdfpIUpvi2xVET6z85W" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/marked@18.4.4/lib/marked.umd.js" integrity="sha384-jNEnTuqSGgoM4cVRjeXME34uTqvv20hwdAqBzDjqmbTZwzOIJeKLFnuBpgC8yIYU" crossorigin="anonymous"></script>
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<canvas id="sky" tabindex="-1" role="img" aria-label="Constellation des notes. Le registre donne les mêmes notes en liste."></canvas>
+<div id="vue">
+  <header class="mono">
+    <nav>
+      <a data-view="registre" href="#/registre">Registre</a>
+      <a data-view="constellation" href="#/constellation">Constellation</a>
+    </nav>
+    <input type="search" placeholder="chercher" aria-label="Chercher un titre" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search">
+    <div id="etats" role="group" aria-label="État"></div>
+    <p id="avis" role="status">Lecture des notes sur GitHub…</p>
+  </header>
+  <main id="registre"></main>
+  <footer class="mono">
+    <span id="legende"></span>
+    <button data-action="recentrer">recentrer</button>
+  </footer>
+</div>
+<article id="panel" tabindex="-1" aria-labelledby="titre" hidden>
+  <div id="barre" class="mono">
+    <button data-action="agrandir" aria-pressed="false">agrandir</button>
+    <button data-action="fermer">fermer</button>
+  </div>
+  <div id="entete" class="mono"></div>
+  <div id="flux"></div>
+  <ul id="autres" hidden></ul>
+  <h1 id="titre"></h1>
+  <div id="texte"></div>
+</article>
+</body>
+</html>
