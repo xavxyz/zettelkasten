@@ -3,8 +3,8 @@ import { REPO, readNotes } from './source.js';
 import { createSky } from './sky.js';
 
 const $ = selector => document.querySelector(selector);
-const [bar, search, notice, register, panel, flow] =
-  ['header', 'input[type=search]', '#avis', '#registre', '#panel', '#flux'].map($);
+const [search, notice, register, panel, flow, others] =
+  ['input[type=search]', '#avis', '#registre', '#panel', '#flux', '#autres'].map($);
 const html = text => String(text).replace(/[&<>"]/g, c => `&#${c.charCodeAt(0)};`);
 const plural = (n, word) => `${n} ${word}${n > 1 ? 's' : ''}`;
 
@@ -64,24 +64,14 @@ function buildRegister() {
 }
 
 /* panel */
-const noteLink = (id, text, label) =>
-  `<a data-note="${html(id)}" href="${address(state.view, id)}"${label ? ` aria-label="${html(label)}"` : ''}>${text}</a>`;
+const noteLink = (id, text) => `<a data-note="${html(id)}" href="${address(state.view, id)}">${text}</a>`;
 
 function openPanel(note) {
-  const before = box.inc(note.id), after = box.out(note.id);
-  const step = (links, direction, text, name) => {
-    if (!links.length) return `<span>${text}</span>`;
-    if (links.length > 1) return `<button data-action="${direction}" aria-expanded="false" aria-controls="liste-${direction}">${text}</button>`;
-    return noteLink(links[0].id, text, `${text}, ${name} : ${box.byId.get(links[0].id).title}`)
-      .replace('<a ', `<a data-action="${direction}" `);
-  };
-  const list = (links, direction) => links.length > 1
-    ? `<ul id="liste-${direction}" hidden>${links.map(l => `<li>${noteLink(l.id, html(box.byId.get(l.id).title))}</li>`).join('')}</ul>` : '';
+  const after = box.out(note.id);
   $('#entete').innerHTML = `<dl>
     <div><dt>État</dt><dd>${note.state}</dd></div>
     <div><dt>Fichier</dt><dd><a href="https://github.com/${REPO}/blob/main/${html(note.path)}">${html(note.path)}</a></dd></div>
-    <div><dt>Liens</dt><dd class="pas">${step(before, 'depuis', `← ${before.length} depuis`, 'précédent')} <i>·</i> ${step(after, 'vers', `${after.length} vers →`, 'suivant')}</dd></div>
-    </dl>${list(before, 'depuis')}${list(after, 'vers')}`;
+    </dl>`;
 
   $('#titre').textContent = note.title;
   const text = $('#texte');
@@ -94,15 +84,19 @@ function openPanel(note) {
   }
   for (const a of panel.querySelectorAll('#entete a[href^="http"], #texte a[href^="http"]')) Object.assign(a, { target: '_blank', rel: 'noopener' });
 
+  others.hidden = true;
   drawFlow();
   panel.scrollTop = 0;
   panel.focus({ preventScroll: true });
 }
 
-function unfold(direction, open) {
-  const button = panel.querySelector(`button[data-action="${direction}"]`);
-  button.setAttribute('aria-expanded', open);
-  $(`#liste-${direction}`).hidden = !open;
+// A hub shows a few neighbours in the flow; the others are listed below it on demand.
+function unfold(direction) {
+  const links = direction === 'depuis' ? box.inc(state.note) : box.out(state.note);
+  others.innerHTML = links.map(l => `<li>${noteLink(l.id, html(box.byId.get(l.id).title))}</li>`).join('');
+  others.hidden = false;
+  others.querySelector('a').focus({ preventScroll: true });
+  others.scrollIntoView({ block: 'start' });
 }
 
 /* flow: Pele draws, the attributes that CSS cannot reach are set here */
@@ -188,8 +182,7 @@ function listen() {
       target.setAttribute('aria-pressed', large);
       target.textContent = large ? 'réduire' : 'agrandir';
     }
-    if (target.hasAttribute('aria-expanded')) unfold(action, target.getAttribute('aria-expanded') === 'false');
-    if (direction) { event.preventDefault(); unfold(direction, true); panel.scrollTop = 0; }
+    if (direction) { event.preventDefault(); unfold(direction); }
   });
   document.addEventListener('keydown', event => {
     if (event.key === 'Escape' && state.note) location.hash = address(state.view);
