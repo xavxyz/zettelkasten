@@ -23,4 +23,4 @@ Le test a trois limites :
 - Appuie : [Ne pas confondre fini et bon](https://github.com/xavxyz/zettelkasten/blob/ff14343540aff6b0eb78fc4ac0540dd2fc553422/research/george-bokhua-style/volume-et-prototypage.md?plain=1#L57-L67), parce que Katie Dill demande de désapprendre que construit veut dire fini, et que fini veut dire bon. La pause donne un moment pour faire cette différence.
 - Nuance : [Avoir un point de vue](https://github.com/xavxyz/zettelkasten/blob/ff14343540aff6b0eb78fc4ac0540dd2fc553422/research/george-bokhua-style/volume-et-prototypage.md?plain=1#L39-L47), parce qu'elle fixe la borne sur le client, et non sur la gêne du créateur : « go one level deeper than what your customer could see ». Ce qui gêne encore l'auteur peut ne plus compter pour personne d'autre.
 
-**Xavier** : je la garde parce que…
+**Xavier** : je garde parce que le système ici n'est pas terminé : il pourrait l'être en apparence, mais il y a de nombreuses choses à ajouter.

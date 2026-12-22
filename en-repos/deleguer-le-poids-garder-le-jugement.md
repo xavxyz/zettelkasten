@@ -18,8 +18,10 @@ Cette fiche tombe sous sa propre critique, car une IA l'a rédigée. C'est une t
 
 **Lien** : *Le goût est difficile à créer, son résultat est facile à copier*, parce que le goût est un cas de ce jugement. L'autre fiche explique pourquoi un bon résultat ne montre pas si quelqu'un l'a exercé.
 
+**Lien** : *Un travail est fini quand, après une pause, plus rien ne gêne*, parce que « je suis en train d'en faire l'expérience sur le système même du zettelkasten » (Xavier, [PR #38](https://github.com/xavxyz/zettelkasten/pull/38)).
+
 **Recherche**, rapprochée par l'agent :
 - Appuie : [Ce que l'on perd si Xavier n'écrit pas](https://github.com/xavxyz/zettelkasten/blob/898b652f3ae72bbd8b24d590f882976d0ac0fd55/research/methode-zettelkasten/reponse.md?plain=1#L104-L114), parce que Luhmann y dit la même chose que Lauren Tan, « Ohne zu schreiben, kann man nicht denken », et qu'une étude sur 344 élèves va dans ce sens : prendre des notes fait mieux comprendre et retenir que d'utiliser seulement un LLM.
 - Nuance : [Ce que cela ne prouve pas](https://github.com/xavxyz/zettelkasten/blob/898b652f3ae72bbd8b24d590f882976d0ac0fd55/research/methode-zettelkasten/reponse.md?plain=1#L122-L131), parce que ces études portent sur l'apprentissage. Aucune ne suit quelqu'un qui garde, reformule ou jette des notes rédigées pour lui. La recherche propose donc deux régimes : l'agent rédige les notes ordinaires, et Xavier écrit d'abord celles qu'il veut vraiment posséder.
 
-**Xavier** : je la garde parce que…
+**Xavier** : je garde parce que je pense que ça fonctionne bien comme ça si ça ne dépasse pas le [2e seuil de mutation d'Illich](https://github.com/xavxyz/zettelkasten/blob/8a2f68ea8c61eb490e6958f4b00c148edefa9e96/research/illich-convivialite/reponse.md?plain=1#L32-L40). Essai à confirmer dans 3 mois.
