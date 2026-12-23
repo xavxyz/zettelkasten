@@ -16,7 +16,7 @@ Sauter cette étape, c'est automatiser des erreurs qu'on n'a jamais vues. La con
 
 S'éloigner est donc un réglage, pas un interrupteur. On regarde moins ce qui a fait ses preuves et qui se rattrape. On continue de regarder ce qui est nouveau, et ce qui ne se défait pas. Une ou deux réussites montrent que le cas courant marche, pas que les cas rares ont été vus.
 
-**Lien** : *Déléguer le poids, garder le jugement*, parce que les deux fiches posent deux questions différentes. Celle-ci demande quand on peut s'éloigner d'une tâche. L'autre demande quelles tâches on garde, même quand l'IA les réussit.
+**Lien** : *Faire faire, sans perdre la puissance de faire*, parce que les deux fiches posent deux questions différentes. Celle-ci demande quand on peut s'éloigner d'une tâche. L'autre demande quelles tâches on garde, même quand l'IA les réussit.
 
 **Recherche**, rapprochée par l'agent :
 - Appuie : [Ne pas automatiser une mauvaise boucle](https://github.com/xavxyz/zettelkasten/blob/1ce7e41d65ceab063e0dc4a43092cce48fbf6753/research/lauren-tan-pyramide/reponse.md?plain=1#L135-L136), parce que Lauren Tan y dit ce que coûte l'ordre inverse : si le travail de départ est mauvais, « automating that loop just produces more slop » ([15:40](https://www.youtube.com/watch?v=O_zcc6Xl12g&t=940s)). C'est la même personne, donc un éclairage de plus, pas une preuve indépendante.

@@ -17,7 +17,7 @@ Pour savoir à qui il revient, il faut regarder ce que la copie ne transporte pa
 
 Copier n'est pas une faute pour autant. Choisir quoi copier demande déjà un peu de jugement, et refaire un bon travail peut apprendre à voir. La copie ne trompe que si on la prend pour une preuve.
 
-**Lien** : *Déléguer le poids, garder le jugement*, parce que l'IA rend la copie presque gratuite. On peut obtenir un rendu juste sans avoir fait un seul des choix qui l'ont produit, et l'autre fiche dit ce qu'on perd alors.
+**Lien** : *Faire faire, sans perdre la puissance de faire*, parce que l'IA rend la copie presque gratuite. On peut obtenir un rendu juste sans avoir fait un seul des choix qui l'ont produit, et l'autre fiche dit ce qu'on perd alors.
 
 **Recherche**, rapprochée par l'agent :
 - Appuie : [Le goût se forme par les erreurs et la répétition](https://github.com/xavxyz/zettelkasten/blob/1ce7e41d65ceab063e0dc4a43092cce48fbf6753/research/lauren-tan-pyramide/reponse.md?plain=1#L147), parce que Lauren Tan y dit d'où vient la difficulté : « building taste is like making a lot of mistakes » ([16:45](https://www.youtube.com/watch?v=7_kbBlaCQ9k&t=1005s)). Copier donne le résultat sans ces erreurs, donc sans ce qu'elles apprennent.

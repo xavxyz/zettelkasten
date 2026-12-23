@@ -1,4 +1,4 @@
-# Un corps fatigué peut continuer, un esprit qui s'endort doit se reposer
+# It is tired, I am not tired
 
 **Départ** : les mots de Xavier, « Je suis prêt à aller dans l'épuisement, mais calmement et simplement », avec une limite : quand l'esprit s'endort, on se repose ([#17](https://github.com/xavxyz/zettelkasten/issues/17)).
 

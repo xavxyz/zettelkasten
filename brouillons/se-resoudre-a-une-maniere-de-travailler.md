@@ -18,7 +18,7 @@ Une limite : une belle manière ne remplace pas un but. On peut travailler simpl
 
 L'emprunt est réel. Dans les textes, on se résout d'abord à l'éveil, souvent pour le bien des autres. Aucune de ces sources ne parle d'une manière de travailler.
 
-**Lien** : *Un corps fatigué peut continuer, un esprit qui s'endort doit se reposer*, parce que cette fiche met la résolution à l'épreuve : que devient « calmement » quand l'énergie manque ?
+**Lien** : *It is tired, I am not tired*, parce que cette fiche met la résolution à l'épreuve : que devient « calmement » quand l'énergie manque ?
 
 **Recherche**, rapprochée par l'agent :
 - Appuie : [Adhiṭṭhāna, la résolution](https://github.com/xavxyz/zettelkasten/blob/795e199e6a0c8ff01e85dde36a24f8b88b37ce0e/research/paramita/reponse.md?plain=1#L19-L28), parce que Mizner y prend pour exemple une pratique de chaque jour, donc une façon de faire que l'on tient, et pas seulement un but lointain.
