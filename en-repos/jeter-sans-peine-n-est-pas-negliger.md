@@ -27,4 +27,4 @@ Aucune de ces sources ne parle de notes ni de brouillons. Le passage du radeau p
 - Appuie : [Suññatā : vide, donc sans importance ?](https://github.com/xavxyz/zettelkasten/blob/795e199e6a0c8ff01e85dde36a24f8b88b37ce0e/research/paramita/reponse.md?plain=1#L90-L105), parce que les derniers mots du Bouddha y tirent de l'impermanence un appel au soin : « Conditions fall apart. Persist with diligence ».
 - Nuance : [Le jetable](https://github.com/xavxyz/zettelkasten/blob/ff14343540aff6b0eb78fc4ac0540dd2fc553422/research/george-bokhua-style/volume-et-prototypage.md?plain=1#L37), parce que Katie Dill montre le risque inverse. Quand l'IA rend le travail facile, il « feels disposable », et on le traite comme tel. La facilité de jeter peut donc venir d'un manque de soin, et non du détachement.
 
-**Xavier** : je la garde parce que…
+**Xavier** : je la garde parce que la « vigilance » comme dit 山山 « fais attention » est primordiale. 注意 le flux d'attention est posé sur l'objet, c'est un flux pas un état : une fois que c'est terminé c'est terminé, on passe à l'action suivante. Cela aura servi à entraîner : je me concentre sur les causes, j'en récolte les effets.
