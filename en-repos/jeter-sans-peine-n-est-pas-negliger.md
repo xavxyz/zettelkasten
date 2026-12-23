@@ -21,7 +21,7 @@ Deux gestes identiques peuvent donc être opposés. On peut jeter un brouillon c
 
 Aucune de ces sources ne parle de notes ni de brouillons. Le passage du radeau porte sur l'enseignement lui-même.
 
-**Lien** : *On peut se résoudre à une manière de travailler, pas seulement à un résultat*, parce que la résolution explique ce qui reste quand on jette : le résultat part, la manière de faire a été exercée.
+**Lien** : *Adhiṭṭhāna, la résolution de travailler sincèrement*, parce que la résolution explique ce qui reste quand on jette : le résultat part, la manière de faire a été exercée.
 
 **Recherche**, rapprochée par l'agent :
 - Appuie : [Suññatā : vide, donc sans importance ?](https://github.com/xavxyz/zettelkasten/blob/795e199e6a0c8ff01e85dde36a24f8b88b37ce0e/research/paramita/reponse.md?plain=1#L90-L105), parce que les derniers mots du Bouddha y tirent de l'impermanence un appel au soin : « Conditions fall apart. Persist with diligence ».

@@ -1,4 +1,4 @@
-# On peut se résoudre à une manière de travailler, pas seulement à un résultat
+# Adhiṭṭhāna, la résolution de travailler sincèrement
 
 **Départ** : la résolution choisie par Xavier, « travailler simplement, proprement et calmement » ([#17](https://github.com/xavxyz/zettelkasten/issues/17)).
 
@@ -24,4 +24,4 @@ L'emprunt est réel. Dans les textes, on se résout d'abord à l'éveil, souvent
 - Appuie : [Adhiṭṭhāna, la résolution](https://github.com/xavxyz/zettelkasten/blob/795e199e6a0c8ff01e85dde36a24f8b88b37ce0e/research/paramita/reponse.md?plain=1#L19-L28), parce que Mizner y prend pour exemple une pratique de chaque jour, donc une façon de faire que l'on tient, et pas seulement un but lointain.
 - Nuance : [Ce que cet usage emprunte](https://github.com/xavxyz/zettelkasten/blob/795e199e6a0c8ff01e85dde36a24f8b88b37ce0e/research/paramita/reponse.md?plain=1#L30-L35), parce que l'agent y relève que « simplement, proprement, calmement » n'est pas une formule des sources, et que « proprement » n'y a pas d'équivalent.
 
-**Xavier** : je la garde parce que…
+**Xavier** : je la garde parce que c'est un bon rappel à l'état d'esprit nécessaire pour travailler sans que je parte en zigzag.
