@@ -23,4 +23,4 @@ Copier n'est pas une faute pour autant. Choisir quoi copier demande déjà un pe
 - Appuie : [Le goût se forme par les erreurs et la répétition](https://github.com/xavxyz/zettelkasten/blob/1ce7e41d65ceab063e0dc4a43092cce48fbf6753/research/lauren-tan-pyramide/reponse.md?plain=1#L147), parce que Lauren Tan y dit d'où vient la difficulté : « building taste is like making a lot of mistakes » ([16:45](https://www.youtube.com/watch?v=7_kbBlaCQ9k&t=1005s)). Copier donne le résultat sans ces erreurs, donc sans ce qu'elles apprennent.
 - Nuance : [L'exemple des 56 essais](https://github.com/xavxyz/zettelkasten/blob/ff14343540aff6b0eb78fc4ac0540dd2fc553422/research/george-bokhua-style/volume-et-prototypage.md?plain=1#L69), parce que Katie Dill y voit le travail dans le rendu lui-même. Un designer a repris 56 fois une animation avec l'IA, et au bout « you can sense the care » ([16:00](https://www.youtube.com/watch?v=GLvFTMtw4Jk&t=960s)). Le résultat dit donc parfois quelque chose du soin. L'IA n'empêche pas non plus le goût, si quelqu'un regarde chaque essai.
 
-**Xavier** : je la garde parce que…
+**Xavier** : je la garde parce que c'est un rappel à comment travailler.
