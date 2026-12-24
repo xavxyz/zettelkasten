@@ -24,4 +24,4 @@ Un signe simple permet de faire la différence : quelle est la dernière décisi
 - Appuie : [Accumuler sans produire](https://github.com/xavxyz/zettelkasten/blob/898b652f3ae72bbd8b24d590f882976d0ac0fd55/research/methode-zettelkasten/reponse.md?plain=1#L133-L138), parce que Christian, de zettelkasten.de, y décrit l'impression trompeuse d'avoir travaillé quand on a seulement collectionné.
 - Nuance : [La surprise et le dialogue avec la boîte](https://github.com/xavxyz/zettelkasten/blob/898b652f3ae72bbd8b24d590f882976d0ac0fd55/research/methode-zettelkasten/reponse.md?plain=1#L65-L77), parce que Luhmann y demande aussi du temps et de l'oubli. Une bonne question posée à une boîte trop jeune rend seulement ce qu'on vient d'y mettre.
 
-**Xavier** : je la garde parce que…
+**Xavier** : je la garde parce que je souhaite utiliser mon zettelkasten de cette manière.
