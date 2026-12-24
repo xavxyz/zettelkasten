@@ -30,7 +30,7 @@ test('a real note gives its state, title, reason and passages', () => {
 
 test('states come from folders and order the notes, then titles', () => {
   const box = parseBox([file('brouillons/c.md', 'Zèbre'), file('brouillons/d.md', 'Écho'), file('en-repos/b.md', 'B'), file('notes/a.md', 'Z')]);
-  assert.deepEqual(box.notes.map(n => [n.id, n.state]), [['a', 'finie'], ['b', 'en repos'], ['d', 'brouillon'], ['c', 'brouillon']]);
+  assert.deepEqual(box.notes.map(n => [n.id, n.state]), [['a', 'notes acceptées'], ['b', 'au reposoir'], ['d', 'scribouillis'], ['c', 'scribouillis']]);
 });
 
 test('several links, loops, islands and unknown titles', () => {
@@ -50,9 +50,9 @@ test('the filter ignores accents and ligatures, and combines state and title', (
   const found = (state, q) => [...filterNotes(box, { state, q })];
   assert.deepEqual(found(ALL, 'régle'), ['a', 'b']);
   assert.deepEqual(found(ALL, 'oeil'), ['a']);
-  assert.deepEqual(found('brouillon', 'regle'), ['b']);
+  assert.deepEqual(found('scribouillis', 'regle'), ['b']);
   assert.deepEqual(found(ALL, '佳花'), ['c']);
-  assert.deepEqual(found('en repos', ''), []);
+  assert.deepEqual(found('au reposoir', ''), []);
 });
 
 test('the flow keeps Mermaid safe from the text of the notes', () => {

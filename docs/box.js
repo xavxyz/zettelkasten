@@ -2,9 +2,9 @@
 
 // The folder gives the state. `ring` and `core` draw the star: core is the filled part of the radius.
 export const STATES = [
-  { folder: 'notes', label: 'finie', ring: false, core: 1 },
-  { folder: 'en-repos', label: 'en repos', ring: true, core: 0.42 },
-  { folder: 'brouillons', label: 'brouillon', ring: true, core: 0 },
+  { folder: 'notes', label: 'notes acceptées', ring: false, core: 1 },
+  { folder: 'en-repos', label: 'au reposoir', ring: true, core: 0.42 },
+  { folder: 'brouillons', label: 'scribouillis', ring: true, core: 0 },
 ];
 export const ALL = 'toutes';
 
