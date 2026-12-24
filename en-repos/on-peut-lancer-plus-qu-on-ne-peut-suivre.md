@@ -24,4 +24,4 @@ Tout ne demande pas à être suivi. Une esquisse ou une recherche peut servir un
 - Appuie : [La file d'attente](https://github.com/xavxyz/zettelkasten/blob/62b4ef4bbd14e16b4b714a4eb2a9c2b28abfcff9/research/atelier-avant-usine/reponse.md?plain=1#L84), parce que Ronacher en tire une règle sur son blog : « When one part of the pipeline becomes dramatically faster, you need to throttle input. » C'est la même personne, donc un éclairage de plus, pas une preuve indépendante.
 - Nuance : [La boucle qui marche](https://github.com/xavxyz/zettelkasten/blob/62b4ef4bbd14e16b4b714a4eb2a9c2b28abfcff9/research/atelier-avant-usine/reponse.md?plain=1#L86), parce qu'il fait une exception pour presque toute recherche, dont le résultat n'a pas besoin de durer. On peut donc lancer davantage de ce qu'on n'aura pas à entretenir, à condition de le lire.
 
-**Xavier** : je la garde parce que…
+**Xavier** : je la garde parce que c'est une réalité que je vis depuis au moins l'âge de 10 ans.

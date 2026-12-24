@@ -20,4 +20,4 @@ Reste une question ouverte : une machine peut-elle faire un premier tri ? Dill c
 - Appuie : [L'humain n'a pas changé](https://github.com/xavxyz/zettelkasten/blob/62b4ef4bbd14e16b4b714a4eb2a9c2b28abfcff9/research/atelier-avant-usine/reponse.md?plain=1#L50-L57), parce qu'Armin Ronacher observe la même chose sur ses propres journées : « human attention is for me at least the limiting factor ».
 - Nuance : [Beaucoup d'essais, beaucoup d'heures](https://github.com/xavxyz/zettelkasten/blob/ff14343540aff6b0eb78fc4ac0540dd2fc553422/research/george-bokhua-style/reponse.md?plain=1#L160-L169), parce que chez George Bokhua la même personne dessine et regarde. Il guette l'accident dans son propre trait : « accident is a key component of the whole process ». En confiant les essais, on perd peut-être une partie de ce que la main fait découvrir.
 
-**Xavier** : je la garde parce que…
+**Xavier** : je la garde parce que je devrais toujours, moi-même, pousser pour plus. Cf. Mizner brothers : « Always more ». Song-ing.
