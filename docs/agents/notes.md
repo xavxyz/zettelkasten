@@ -57,6 +57,7 @@ Read them before drafting, and check the note against them before showing it.
 - When Xavier has finished the last line of a draft, move it to `au-reposoir/`. Xavier may have done it from a phone, so check `scribouillis/` for finished last lines when the box is opened.
 - After a night, when Xavier opens the box again, first show the notes in `au-reposoir/` kept before that night. If nothing bothers Xavier, move the note to `notes-acceptees/`: it is accepted.
 - An accepted note that is revised stays in `notes-acceptees/`: it does not rest again.
+- Each time a note changes folder, without asking: commit the move on `main`, run `verify-note-lifecycle`, and push if every rule holds. If one breaks, don't push: tell Xavier.
 
 ## Lever
 
