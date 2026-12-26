@@ -24,4 +24,4 @@ Avant d'ajouter une règle, on peut donc se demander : est-ce que je l'ai déjà
 - Appuie : [Le seuil](https://github.com/xavxyz/zettelkasten/blob/1ce7e41d65ceab063e0dc4a43092cce48fbf6753/research/lauren-tan-pyramide/reponse.md?plain=1#L120), parce que pstack y distingue les deux temps : une règle écrite que rien ne fait respecter, puis l'erreur qui revient, « that's a repeat, so fix it at the highest level in the same change ».
 - Nuance : [Ce qui se transpose mal](https://github.com/xavxyz/zettelkasten/blob/1ce7e41d65ceab063e0dc4a43092cce48fbf6753/research/lauren-tan-pyramide/reponse.md?plain=1#L214-L219), parce que l'agent y relève qu'un texte est surtout du jugement. Lauren Tan le dit des spécifications : « nothing can prove that your spec is right, only you can judge ».
 
-**Xavier** : je la garde parce que…
+**Xavier** : je la garde parce que sans ça c'est l'enfer. Mais il faut aussi maintenir les contrôles -> c'est jardiner !
