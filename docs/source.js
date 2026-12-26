@@ -9,9 +9,13 @@ const attempt = action => { try { return action(); } catch { return null; } };
 const kept = key => attempt(() => localStorage.getItem(key));
 const keep = (key, value) => attempt(() => localStorage.setItem(key, value));
 
+// `reason` is the part of an error that the reader is told.
+const failure = (reason, url, cause) => Object.assign(new Error(`${reason} ${url}`, { cause }), { reason });
+
 async function get(url) {
-  const response = await fetch(url, { signal: AbortSignal.timeout(15000) });
-  if (!response.ok) throw new Error(`${response.status} ${url}`);
+  const response = await fetch(url, { signal: AbortSignal.timeout(15000) })
+    .catch(cause => { throw failure('GitHub ne répond pas', url, cause); });
+  if (!response.ok) throw failure(`GitHub répond par une erreur (${response.status})`, url);
   return response;
 }
 
@@ -50,16 +54,16 @@ function remember(listing) {
   keep(LISTING, JSON.stringify(listing));
 }
 
-// `since` is the date of the kept copy when GitHub did not answer, null when the notes are fresh.
+// `since` is the date of the kept copy when GitHub could not be read and `reason` says why, null when the notes are fresh.
 export async function readNotes() {
   try {
     const listing = await readListing();
     const files = await readTexts(listing);
     remember(listing);
-    return { files, since: null };
+    return { files, since: null, reason: null };
   } catch (error) {
     const listing = JSON.parse(kept(LISTING));
     if (!listing) throw error;
-    return { files: await readTexts(listing), since: listing.date };
+    return { files: await readTexts(listing), since: listing.date, reason: error.reason };
   }
 }

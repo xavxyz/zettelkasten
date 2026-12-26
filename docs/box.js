@@ -2,9 +2,9 @@
 
 // The folder gives the state. `ring` and `core` draw the star: core is the filled part of the radius.
 export const STATES = [
-  { folder: 'notes', label: 'notes acceptées', ring: false, core: 1 },
-  { folder: 'en-repos', label: 'au reposoir', ring: true, core: 0.42 },
-  { folder: 'brouillons', label: 'scribouillis', ring: true, core: 0 },
+  { folder: 'notes-acceptees', label: 'notes acceptées', ring: false, core: 1 },
+  { folder: 'au-reposoir', label: 'au reposoir', ring: true, core: 0.42 },
+  { folder: 'scribouillis', label: 'scribouillis', ring: true, core: 0 },
 ];
 export const ALL = 'toutes';
 
@@ -173,7 +173,7 @@ export function fakeBox(n) {
     const count = random() < 0.08 ? 0 : random() < 0.3 ? 3 : 1;
     const links = Array.from({ length: count }, () => (random() < 0.15 ? pick(hubs) : near()))
       .map(to => `**Lien** : *${to}*, parce que cette note factice en éclaire une autre. Elle ne dit rien de plus.`);
-    const folder = random() < 0.25 ? 'notes' : random() < 0.25 ? 'en-repos' : 'brouillons';
+    const folder = random() < 0.25 ? 'notes-acceptees' : random() < 0.25 ? 'au-reposoir' : 'scribouillis';
     const passage = `- ${i % 2 ? 'Appuie' : 'Nuance'} : [Un passage factice](https://github.com/), parce que c'est un exemple.`;
     return { path: `${folder}/factice-${i + 1}.md`, md: [`# ${title}`, '**La source dit** : texte factice.', ...links, passage].join('\n\n') };
   }));

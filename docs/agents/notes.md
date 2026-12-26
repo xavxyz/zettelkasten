@@ -6,9 +6,9 @@ How an agent drafts a note, and how Xavier reviews it.
 
 The folder marks the state of a note:
 
-- `brouillons/`: the agent's drafts, not kept yet.
-- `en-repos/`: notes Xavier kept by finishing the last line, resting for a night.
-- `notes/`: finished notes. Xavier came back after the night and nothing bothered.
+- `scribouillis/`: the agent's drafts, not kept yet.
+- `au-reposoir/`: notes Xavier kept by finishing the last line, resting for a night.
+- `notes-acceptees/`: accepted notes. Xavier came back after the night and nothing bothered.
 
 Research stays on its own `research/<name>` branch.
 
@@ -54,8 +54,9 @@ Read them before drafting, and check the note against them before showing it.
 - Show one draft at a time, when Xavier asks. Keep no count and send no reminder.
 - A note needs at least one link to our research before Xavier can keep it.
 - Xavier keeps it, corrects it in a sentence, rewords it or throws it away. Throwing one away unread is fine.
-- When Xavier has finished the last line of a draft, move it to `en-repos/`. Xavier may have done it from a phone, so check `brouillons/` for finished last lines when the box is opened.
-- After a night, when Xavier opens the box again, first show the notes in `en-repos/` kept before that night. If nothing bothers Xavier, move the note to `notes/`: it is finished.
+- When Xavier has finished the last line of a draft, move it to `au-reposoir/`. Xavier may have done it from a phone, so check `scribouillis/` for finished last lines when the box is opened.
+- After a night, when Xavier opens the box again, first show the notes in `au-reposoir/` kept before that night. If nothing bothers Xavier, move the note to `notes-acceptees/`: it is accepted.
+- An accepted note that is revised stays in `notes-acceptees/`: it does not rest again.
 
 ## Lever
 
