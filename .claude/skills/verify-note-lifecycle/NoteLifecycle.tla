@@ -3,7 +3,7 @@
    the official state (STATES in docs/box.js). *)
 CONSTANT Break
 VARIABLES
-  folder,     \* "none", "brouillons", "en-repos", "notes", "thrown"
+  folder,     \* "none", "scribouillis", "au-reposoir", "notes-acceptees", "thrown"
   research,   \* the note has a link to our research
   lastLine,   \* Xavier has finished the last line
   night       \* a night has passed since
@@ -11,25 +11,25 @@ vars == <<folder, research, lastLine, night>>
 
 Init == folder = "none" /\ research = FALSE /\ lastLine = FALSE /\ night = FALSE
 
-AgentDrafts == /\ folder = "none" /\ folder' = "brouillons" /\ research' \in BOOLEAN
+AgentDrafts == /\ folder = "none" /\ folder' = "scribouillis" /\ research' \in BOOLEAN
                /\ UNCHANGED <<lastLine, night>>
-AgentLinksResearch == /\ folder = "brouillons" /\ ~research /\ research' = TRUE
+AgentLinksResearch == /\ folder = "scribouillis" /\ ~research /\ research' = TRUE
                       /\ UNCHANGED <<folder, lastLine, night>>
-XavierThrowsAway == /\ folder = "brouillons" /\ ~lastLine /\ folder' = "thrown"
+XavierThrowsAway == /\ folder = "scribouillis" /\ ~lastLine /\ folder' = "thrown"
                     /\ UNCHANGED <<research, lastLine, night>>
 \* Perhaps from a phone, so the file stays where it is.
-XavierKeeps == /\ folder = "brouillons" /\ ~lastLine /\ lastLine' = TRUE
+XavierKeeps == /\ folder = "scribouillis" /\ ~lastLine /\ lastLine' = TRUE
                /\ UNCHANGED <<folder, research, night>>
-AgentMovesToRest == /\ folder = "brouillons" /\ (lastLine \/ Break = "no-last-line")
+AgentMovesToRest == /\ folder = "scribouillis" /\ (lastLine \/ Break = "no-last-line")
                     /\ (research \/ Break = "no-research-check")
-                    /\ folder' = "en-repos" /\ UNCHANGED <<research, lastLine, night>>
+                    /\ folder' = "au-reposoir" /\ UNCHANGED <<research, lastLine, night>>
 NightPasses == /\ lastLine /\ ~night /\ night' = TRUE
                /\ UNCHANGED <<folder, research, lastLine>>
-NothingBothers == /\ folder = "en-repos" /\ (night \/ Break = "no-night")
-                  /\ folder' = "notes"
+NothingBothers == /\ folder = "au-reposoir" /\ (night \/ Break = "no-night")
+                  /\ folder' = "notes-acceptees"
                   /\ UNCHANGED <<research, lastLine, night>>
-\* "A finished note that is revised stays in `notes/`: it does not rest again."
-Revised == folder = "notes" /\ UNCHANGED vars
+\* "An accepted note that is revised stays in `notes-acceptees/`: it does not rest again."
+Revised == folder = "notes-acceptees" /\ UNCHANGED vars
 Over == folder = "thrown" /\ UNCHANGED vars
 
 Next == \/ AgentDrafts \/ AgentLinksResearch \/ XavierThrowsAway \/ XavierKeeps
@@ -37,9 +37,9 @@ Next == \/ AgentDrafts \/ AgentLinksResearch \/ XavierThrowsAway \/ XavierKeeps
 Spec == Init /\ [][Next]_vars
 
 \* A kept note has a link to our research.
-KeptHasResearch == folder \in {"en-repos", "notes"} => research
-\* A note past brouillons/ has Xavier's last line.
-KeptByXavier == folder \in {"en-repos", "notes"} => lastLine
-\* A finished note has rested for a night.
-FinishedHasRested == folder = "notes" => night
+KeptHasResearch == folder \in {"au-reposoir", "notes-acceptees"} => research
+\* A note past scribouillis/ has Xavier's last line.
+KeptByXavier == folder \in {"au-reposoir", "notes-acceptees"} => lastLine
+\* An accepted note has rested for a night.
+AcceptedHasRested == folder = "notes-acceptees" => night
 =============================================================================

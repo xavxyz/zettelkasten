@@ -68,7 +68,7 @@ export const tick = () => new Promise(resolve => setTimeout(resolve, 0));
 const REPO_FILES = { hub: 1, moyeu: 2 };   // two hubs, so that the box "et n autres" is drawn
 export function sampleNotes() {
   const files = [];
-  const note = (id, title, ...links) => files.push({ path: `brouillons/${id}.md`, sha: `sha-${id}`, md: [`# ${title}`, ...links.map(t => `**Lien** : *${t}*, parce que c'est un essai.`)].join('\n\n') });
+  const note = (id, title, ...links) => files.push({ path: `scribouillis/${id}.md`, sha: `sha-${id}`, md: [`# ${title}`, ...links.map(t => `**Lien** : *${t}*, parce que c'est un essai.`)].join('\n\n') });
   for (const id of Object.keys(REPO_FILES)) {
     note(id, `Le ${id}`, 'Une note liée à hub 0');
     for (let i = 0; i < 9; i++) note(`${id}-${i}`, `Une note liée à ${id} ${i}`, `Le ${id}`);

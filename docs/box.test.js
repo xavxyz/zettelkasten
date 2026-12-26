@@ -29,16 +29,16 @@ test('a real note gives its state, title, reason and passages', () => {
 });
 
 test('states come from folders and order the notes, then titles', () => {
-  const box = parseBox([file('brouillons/c.md', 'Zèbre'), file('brouillons/d.md', 'Écho'), file('en-repos/b.md', 'B'), file('notes/a.md', 'Z')]);
+  const box = parseBox([file('scribouillis/c.md', 'Zèbre'), file('scribouillis/d.md', 'Écho'), file('au-reposoir/b.md', 'B'), file('notes-acceptees/a.md', 'Z')]);
   assert.deepEqual(box.notes.map(n => [n.id, n.state]), [['a', 'notes acceptées'], ['b', 'au reposoir'], ['d', 'scribouillis'], ['c', 'scribouillis']]);
 });
 
 test('several links, loops, islands and unknown titles', () => {
   const box = parseBox([
-    file('notes/a.md', 'L’œil décide', '**Lien** : *Second*, parce que oui. Et encore.', '**Lien** : *Troisième*, parce qu’il le faut', '**Lien** : *Jamais écrite*, parce que non'),
-    file('notes/b.md', 'Second', "**Lien** : *L'œil décide*, parce qu'on boucle."),
-    file('notes/c.md', 'Troisième'),
-    file('notes/d.md', 'Île'),
+    file('notes-acceptees/a.md', 'L’œil décide', '**Lien** : *Second*, parce que oui. Et encore.', '**Lien** : *Troisième*, parce qu’il le faut', '**Lien** : *Jamais écrite*, parce que non'),
+    file('notes-acceptees/b.md', 'Second', "**Lien** : *L'œil décide*, parce qu'on boucle."),
+    file('notes-acceptees/c.md', 'Troisième'),
+    file('notes-acceptees/d.md', 'Île'),
   ]);
   assert.deepEqual(box.out('a'), [{ id: 'b', why: 'oui. Et encore.' }, { id: 'c', why: 'il le faut' }]);
   assert.deepEqual(box.inc('a'), [{ id: 'b', why: 'on boucle.' }]);
@@ -46,7 +46,7 @@ test('several links, loops, islands and unknown titles', () => {
 });
 
 test('the filter ignores accents and ligatures, and combines state and title', () => {
-  const box = parseBox([file('notes/a.md', 'L’œil et la règle'), file('brouillons/b.md', 'La REGLE seule'), file('brouillons/c.md', '幽種佳花')]);
+  const box = parseBox([file('notes-acceptees/a.md', 'L’œil et la règle'), file('scribouillis/b.md', 'La REGLE seule'), file('scribouillis/c.md', '幽種佳花')]);
   const found = (state, q) => [...filterNotes(box, { state, q })];
   assert.deepEqual(found(ALL, 'régle'), ['a', 'b']);
   assert.deepEqual(found(ALL, 'oeil'), ['a']);
@@ -58,8 +58,8 @@ test('the filter ignores accents and ligatures, and combines state and title', (
 test('the flow keeps Mermaid safe from the text of the notes', () => {
   const nasty = 'Un "titre" [et] #1 | `code` ; %% <b>';
   const box = parseBox([
-    file('notes/a.md', nasty, '**Lien** : *B*, parce que a|b "c" --> d]. Suite.', '- Nuance : [Un "passage"](https://example.org/p#L1), parce que.'),
-    file('notes/b.md', 'B'),
+    file('notes-acceptees/a.md', nasty, '**Lien** : *B*, parce que a|b "c" --> d]. Suite.', '- Nuance : [Un "passage"](https://example.org/p#L1), parce que.'),
+    file('notes-acceptees/b.md', 'B'),
   ]);
   const { text, nodes } = flowText(box, 'a', false);
   const labels = [...text.matchAll(/"([^"]*)"/g)].map(m => m[1]);
@@ -72,8 +72,8 @@ test('the flow keeps Mermaid safe from the text of the notes', () => {
 });
 
 test('the flow of a hub stays short and sends to the list', () => {
-  const many = Array.from({ length: 20 }, (_, i) => file(`notes/n${i}.md`, `N${i}`, '**Lien** : *Centre*, parce que oui'));
-  const { nodes } = flowText(parseBox([file('notes/centre.md', 'Centre'), ...many]), 'centre', false);
+  const many = Array.from({ length: 20 }, (_, i) => file(`notes-acceptees/n${i}.md`, `N${i}`, '**Lien** : *Centre*, parce que oui'));
+  const { nodes } = flowText(parseBox([file('notes-acceptees/centre.md', 'Centre'), ...many]), 'centre', false);
   assert.equal(Object.values(nodes).filter(n => n.note).length, 6);
   assert.deepEqual(Object.values(nodes).at(-1), { title: 'et 14 autres', list: 'depuis' });
 });
