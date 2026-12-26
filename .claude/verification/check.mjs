@@ -2,7 +2,7 @@
 // node .claude/verification/check.mjs [--prove] [skill ...]
 // Checks the models and the real code against the same rules. --prove also breaks each rule on purpose.
 import { execFile, execFileSync } from 'node:child_process';
-import { cpSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
+import { cpSync, existsSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { availableParallelism, tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -21,7 +21,8 @@ if (process.argv[2] === '--real') {
 }
 
 const prove = process.argv.includes('--prove');
-const known = readdirSync(skills).filter(s => s.startsWith('verify-'));
+// verify-site drives a browser and has no model: it runs by itself.
+const known = readdirSync(skills).filter(s => existsSync(join(skills, s, 'verify.mjs')));
 const wanted = process.argv.slice(2).filter(a => a !== '--prove');
 const unknown = wanted.filter(s => !known.includes(s));
 if (unknown.length) { console.error(`Unknown: ${unknown.join(', ')}. Known: ${known.join(', ')}`); process.exit(2); }
