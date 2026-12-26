@@ -28,7 +28,7 @@ export default async function check(docs) {
     const arrival = history.findIndex(h => h.at?.startsWith(`${finished}/`) && !h.status.startsWith('M'));
     if (!known.has(history[arrival].commit)) continue;
     const kept = history.slice(arrival).filter(h => lastLine(git('show', `${h.commit}:${h.at}`))).at(-1);
-    if (kept.day >= history[arrival].day) found.FinishedHasRested.push(`${name} (gardée et finie le ${kept.day})`);
+    if (kept.day >= history[arrival].day) found.FinishedHasRested.push(`${name} (gardée et acceptée le ${kept.day})`);
   }
   return Object.fromEntries(rules.map(r => [r, found[r].length ? found[r].join(' ; ') : null]));
 }

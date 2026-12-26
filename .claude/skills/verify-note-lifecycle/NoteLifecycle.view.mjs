@@ -3,7 +3,7 @@ export const title = 'Cycle de vie des notes';
 export const state = v => {
   if (v.folder === 'none') return 'Pas encore de note';
   if (v.folder === 'thrown') return 'Jetée';
-  if (v.folder === 'brouillons') return v.lastLine ? 'Gardée, encore dans brouillons/' : 'Brouillon';
+  if (v.folder === 'brouillons') return v.lastLine ? 'Gardée, encore dans brouillons/' : 'Scribouillis';
   if (v.folder === 'en-repos') return v.night ? 'Au reposoir, prête à relire' : 'Au reposoir';
   return 'Acceptée';
 };
