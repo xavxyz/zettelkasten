@@ -7,7 +7,7 @@
 
 ## Notes
 
-When drafting, showing or revising a note, or opening a lever in a project, read `docs/agents/notes.md`.
+When manipulating a note, or opening a lever in a project, read `docs/agents/notes.md`.
 
 ## Corrections
 
