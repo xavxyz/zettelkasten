@@ -56,6 +56,7 @@ Read them before drafting, and check the note against them before showing it.
 - Xavier keeps it, corrects it in a sentence, rewords it or throws it away. Throwing one away unread is fine.
 - When Xavier has finished the last line of a draft, move it to `en-repos/`. Xavier may have done it from a phone, so check `brouillons/` for finished last lines when the box is opened.
 - After a night, when Xavier opens the box again, first show the notes in `en-repos/` kept before that night. If nothing bothers Xavier, move the note to `notes/`: it is finished.
+- A finished note that is revised stays in `notes/`: it does not rest again.
 
 ## Lever
 

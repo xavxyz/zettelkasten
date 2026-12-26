@@ -40,7 +40,7 @@ export function createSky(canvas, box, { free, button, open }) {
   let width = 0, height = 0, scale = 1;
   let camera = { rotation: LANDSCAPE, zoom: 1, x: 0, y: 0 };
   let touched = false;      // the reader has moved the camera
-  let beforePanel = null;   // where the camera was before a note was opened
+  let beforePanel = null;   // the view to give back when the note closes: a place, or `framed` for the whole box
   let easing = null, frame = 0;
   let chosen = null, matching = null, searching = false, hovered = null;
   let labels = [];
@@ -72,19 +72,23 @@ export function createSky(canvas, box, { free, button, open }) {
     slideTo(camera.x + middle.x - chosen.x, camera.y + middle.y - chosen.y, smooth);
   }
 
-  function reset(smooth) {
+  // Sets the scale at which the whole box fits the free place, and gives the rotation it fits in.
+  function fit() {
     const top = free().y;
     const w = width - 2 * clamp(width * 0.1, 44, 150), h = height - top - 130;
-    camera = { ...camera, rotation: w < h ? PORTRAIT : LANDSCAPE, zoom: 1 };
+    const rotation = w < h ? PORTRAIT : LANDSCAPE, kept = camera;
+    camera = { rotation, zoom: 1, x: 0, y: 0 };
     scale = 1;
-    const from = { x: camera.x, y: camera.y };
-    Object.assign(camera, { x: 0, y: 0 });
     project();
     const extent = axis => 2 * Math.max(...stars.map(s => Math.abs(s[axis])), 1e-3);
     scale = Math.min(w / extent('x'), h / extent('y'));
-    Object.assign(camera, from);
+    camera = kept;
+    return rotation;
+  }
+  function reset(smooth) {
+    camera = { ...camera, rotation: fit(), zoom: 1 };
     touched = false;
-    beforePanel = null;
+    beforePanel = chosen && { framed: true, zoom: 1 };
     aim(smooth);
   }
 
@@ -222,6 +226,12 @@ export function createSky(canvas, box, { free, button, open }) {
   function redraw() { if (!frame && width) frame = requestAnimationFrame(draw); }
 
   /* gestures */
+  function hover(star) {
+    if (star === hovered) return;
+    hovered = star;
+    canvas.style.cursor = star ? 'pointer' : '';
+    redraw();
+  }
   function starAt(x, y, reach) {
     let best = null, distance = Infinity;
     for (const star of stars) {
@@ -261,9 +271,7 @@ export function createSky(canvas, box, { free, button, open }) {
   canvas.addEventListener('pointermove', e => {
     const last = pointers.get(e.pointerId), now = { x: e.clientX, y: e.clientY };
     if (!last) {
-      const over = e.pointerType === 'mouse' ? starAt(now.x, now.y, 14) : null;
-      if (over !== hovered) { hovered = over; canvas.style.cursor = over ? 'pointer' : ''; redraw(); }
-      return;
+      return hover(e.pointerType === 'mouse' ? starAt(now.x, now.y, 14) : null);
     }
     if (pointers.size === 1) {
       if (!gesture.dragged && Math.hypot(now.x - gesture.x, now.y - gesture.y) < (e.pointerType === 'mouse' ? 4 : 9)) return;
@@ -289,7 +297,7 @@ export function createSky(canvas, box, { free, button, open }) {
   };
   canvas.addEventListener('pointerup', release);
   canvas.addEventListener('pointercancel', release);
-  canvas.addEventListener('pointerleave', () => { if (hovered) { hovered = null; redraw(); } });
+  canvas.addEventListener('pointerleave', () => hover(null));
   canvas.addEventListener('contextmenu', e => e.preventDefault());
   canvas.addEventListener('wheel', e => {
     e.preventDefault();
@@ -306,14 +314,17 @@ export function createSky(canvas, box, { free, button, open }) {
       matching = matches;
       searching = Boolean(query);
       if (next === chosen) return redraw();
-      if (next && !chosen) beforePanel = { x: camera.x, y: camera.y, zoom: camera.zoom };
+      // During a slide, the view to give back is the one it was going to.
+      if (next && !chosen) { const { x, y } = easing?.to ?? camera; beforePanel = { x, y, zoom: camera.zoom }; }
       chosen = next;
-      hovered = null;
+      hover(null);
       if (!width) return;
       if (chosen) return aim(true);
       // Closing gives the view back as it was, unless the reader zoomed somewhere else meanwhile.
-      if (!touched) aim(true);
-      else if (beforePanel?.zoom === camera.zoom) slideTo(beforePanel.x, beforePanel.y, true);
+      const back = beforePanel?.zoom === camera.zoom ? beforePanel : null;
+      if (back?.framed) fit();   // it was fitted beside the panel, where the bar is higher
+      if (!touched || back?.framed) aim(true);
+      else if (back) slideTo(back.x, back.y, true);
       else redraw();
     },
     screen(id) {

@@ -24,14 +24,15 @@ function update(change) {
   const before = state;
   state = { ...state, ...change };
   const { view, note, filter } = state;
+  for (const button of document.querySelectorAll('[data-state]')) {
+    button.setAttribute('aria-pressed', button.dataset.state === filter.state);
+  }
+  if (!sky) return;   // still reading: start() shows what the reader asked meanwhile
   document.body.className = `${view} ${note ? 'ouvert' : ''}`;
   document.title = note ? box.byId.get(note).title : 'Notes';
   for (const link of document.querySelectorAll('nav a')) {
     link.setAttribute('href', address(link.dataset.view, note));
     link.setAttribute('aria-current', link.dataset.view === view);
-  }
-  for (const button of document.querySelectorAll('[data-state]')) {
-    button.setAttribute('aria-pressed', button.dataset.state === filter.state);
   }
 
   const matches = filterNotes(box, filter);
@@ -45,12 +46,18 @@ function update(change) {
   panel.hidden = !note;
   if (note !== before.note) {
     if (note) openPanel(box.byId.get(note));
-    else (view === 'registre' ? rowOf(before.note) : $('#sky')).focus({ preventScroll: true });
+    else leavePanel(view, rowOf(before.note));
   } else if (view !== before.view) {
     panel.querySelectorAll('[data-note]').forEach(a => a.setAttribute('href', address(view, a.dataset.note)));
   }
   if (note && (note !== before.note || view !== before.view)) rowOf(note).scrollIntoView({ block: 'center' });
   sky.show({ note, matches, query: fold(filter.q) });
+}
+
+// The filter may hide the row of the note that closes. A reader who is typing stays in the search.
+function leavePanel(view, row) {
+  const target = view === 'constellation' ? $('#sky') : !row.hidden ? row : document.activeElement === search ? null : register;
+  target?.focus({ preventScroll: true });
 }
 
 /* register */
@@ -75,7 +82,9 @@ function openPanel(note) {
 
   $('#titre').textContent = note.title;
   const text = $('#texte');
-  text.innerHTML = marked.parse(note.md.replace(/^# .+\n/m, ''));
+  const md = note.md.replace(/^# .+\n/m, '');
+  // Without the CDN, the note is shown as it is written.
+  text.innerHTML = globalThis.marked ? marked.parse(md) : `<p class="brut">${html(md.trim())}</p>`;
   for (const strong of text.querySelectorAll('strong')) {
     if (!/^Liens?$/.test(strong.textContent)) continue;
     const title = strong.parentElement.querySelector('em');
@@ -103,7 +112,7 @@ function unfold(direction) {
 let drawnWidth = 0;
 function drawFlow() {
   const note = box.byId.get(state.note);
-  flow.hidden = !(box.inc(note.id).length + box.out(note.id).length + note.research.length);
+  flow.hidden = !globalThis.pele || !(box.inc(note.id).length + box.out(note.id).length + note.research.length);
   if (flow.hidden) return;
   const width = drawnWidth = flow.clientWidth;
   const narrow = width < 600;
@@ -166,9 +175,9 @@ function roundPill(rect) {
   rect.setAttribute('rx', Math.min(25, rect.getAttribute('height') / 2));
 }
 
-/* events */
+/* events: the bar is on screen while the notes are read, so the page listens before start() */
 function listen() {
-  addEventListener('hashchange', () => update(readAddress()));
+  addEventListener('hashchange', () => { if (sky) update(readAddress()); });
   search.addEventListener('input', () => update({ filter: { ...state.filter, q: search.value } }));
   document.addEventListener('click', event => {
     const target = event.target.closest('[data-state], [data-action], [data-unfold]');
@@ -187,8 +196,6 @@ function listen() {
   document.addEventListener('keydown', event => {
     if (event.key === 'Escape' && state.note) location.hash = address(state.view);
   });
-  new ResizeObserver(() => { if (state.note && flow.clientWidth && flow.clientWidth !== drawnWidth) drawFlow(); }).observe(flow);
-  new ResizeObserver(() => sky.resize()).observe($('#sky'));
 }
 
 function buildBar() {
@@ -201,31 +208,33 @@ function buildBar() {
 async function start() {
   notice.textContent = 'Lecture des notes sur GitHub…';
   const demo = +new URLSearchParams(location.search).get('demo');
-  let since = null;
+  let since = null, reason = null;
   try {
     if (demo > 0) box = fakeBox(Math.min(demo, 2000));
     else {
       const read = await readNotes();
       box = parseBox(read.files);
-      since = read.since;
+      ({ since, reason } = read);
     }
   } catch (error) {
     console.error(error);
-    notice.innerHTML = 'GitHub ne répond pas, et ce navigateur ne garde aucune copie des notes. <button id="reessayer">réessayer</button>';
+    notice.innerHTML = `${error.reason ?? 'La lecture des notes a échoué'}, et ce navigateur ne garde aucune copie des notes. <button id="reessayer">réessayer</button>`;
     $('#reessayer').onclick = start;
     return;
   }
   notice.textContent = since
-    ? `GitHub ne répond pas : notes lues le ${new Date(since).toLocaleString('fr', { dateStyle: 'long', timeStyle: 'short' })}.` : '';
+    ? `${reason ?? 'La lecture des notes a échoué'} : notes lues le ${new Date(since).toLocaleString('fr', { dateStyle: 'long', timeStyle: 'short' })}.` : '';
   buildRegister();
   sky = window.__sky = createSky($('#sky'), box, {
     free: () => register.getBoundingClientRect(),
     button: () => $('[data-action="recentrer"]').getBoundingClientRect(),
     open: id => { location.hash = address(state.view, id); },
   });
+  new ResizeObserver(() => { if (state.note && flow.clientWidth && flow.clientWidth !== drawnWidth) drawFlow(); }).observe(flow);
+  new ResizeObserver(() => sky.resize()).observe($('#sky'));
   update(readAddress());
-  listen();
 }
 
 buildBar();
+listen();
 start();
