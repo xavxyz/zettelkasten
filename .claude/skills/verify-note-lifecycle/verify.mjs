@@ -19,7 +19,7 @@ const draft = (repo, git) => {
 };
 
 export default {
-  sync: '18d464a',
+  sync: '9e0dc44',
   covers: ['docs/agents/notes.md', 'docs/box.js'],
   findings: {},
   models: {
