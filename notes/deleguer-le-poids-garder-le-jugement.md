@@ -4,6 +4,8 @@
 
 Leur vidéo résume Lauren Tan. L'image du muscle est d'eux. Elle, elle parle d'écriture : « for me writing is like a form of thinking » ([34:23](https://www.youtube.com/watch?v=doLKqG8TefU&t=2063s)). Quand elle dicte à ses bots, sa pensée se disperse. Quand elle tape, trouver ses mots « forces your brain to sort of think about what you're trying to say » ([34:50](https://www.youtube.com/watch?v=doLKqG8TefU&t=2090s)). Elle laisse donc ses bots lui chercher l'information, « But I'll do the writing myself » ([35:13](https://www.youtube.com/watch?v=doLKqG8TefU&t=2113s)). *(Lauren Tan avec Matt Palmer, sous-titres automatiques)*
 
+Elle le dit aussi par écrit : « i still strongly believe that writing is thinking ». Elle ne laisse jamais un agent écrire à sa place, même si elle admet que c'est plus difficile pour les prompts. Elle y voit un autre gain, qu'elle présente comme une supposition : « i suspect it also helps with prompting ». Savoir dire clairement ce qu'on veut, avec le vocabulaire du métier, aiderait à mieux diriger ses agents ([13 octobre 2026](https://x.com/poteto/status/2109885001584292091)). *(Post lu en entier.)*
+
 Mitchell Hashimoto trace la même limite pour une autre raison. Il refuse les LLM pour ce qui s'adresse à des humains, parce que « people should talk to other people » ([11:30](https://www.youtube.com/watch?v=rF50NzSIpik&t=690s)). *(Chez Julia Rosenberg, sous-titres automatiques)*
 
 Alain Damasio donne à cette limite ses deux mots. La puissance est la « capacité humaine à faire, directement et sans interface ». Le pouvoir est la « possibilité de faire faire » (*Vallée du silicium*, Seuil, 2024, [cité par l'Atelier des Futurs](https://atelierdesfuturs.org/citation/passer-de-la-puissance-au-pouvoir/), sans la page). L'un peut coûter l'autre : parfois, « cet accroissement de pouvoir que donne la technologie se paie par une diminution de la puissance ». Il ne refuse pas l'outil pour autant : « Il faut arbitrer » ([entretien avec Socialter](https://www.socialter.fr/article/alain-damasio-rendre-desirable-autre-chose-que-le-transhumanisme-1)). *(Entretien lu en ligne, livre lu seulement à travers cette citation.)*
@@ -15,6 +17,8 @@ Une même tâche peut changer de côté. Un résumé demandé pour savoir s'il f
 Une question aide à trancher : devrai-je savoir l'expliquer sans l'IA ? Si oui, c'est à moi de le formuler, même mal, même lentement. L'IA peut venir après, pour critiquer.
 
 Garder le jugement ne veut donc pas dire garder seulement la dernière décision. Approuver un texte demande moins que de l'écrire. Et à force de ne faire qu'approuver, on risque de perdre ce qui permettait de bien approuver.
+
+Si Lauren Tan a raison sur les prompts, écrire soi-même ne s'oppose pas à faire faire : c'est aussi ce qui permet de bien le demander.
 
 Cette fiche tombe sous sa propre critique, car une IA l'a rédigée. C'est une tension relevée par l'agent, pas une contradiction dite par les sources. La réponse essayée ici est la ligne « Xavier » : elle demande à Xavier de dire avec ses mots pourquoi l'idée compte.
 
