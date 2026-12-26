@@ -27,4 +27,4 @@ La limite tient à l'œil lui-même. Il a été exercé pendant des années. « 
 - Appuie : [Inscrire ses critères dans l'outil](https://github.com/xavxyz/zettelkasten/blob/ff14343540aff6b0eb78fc4ac0540dd2fc553422/research/george-bokhua-style/volume-et-prototypage.md?plain=1#L49-L55), parce que Katie Dill arrive à la même limite par un autre métier. En citant Christopher Alexander, elle rappelle qu'un système peut respecter toutes les règles et rester mort.
 - Nuance : [La grille vient à son heure](https://github.com/xavxyz/zettelkasten/blob/ff14343540aff6b0eb78fc4ac0540dd2fc553422/research/george-bokhua-style/reponse.md?plain=1#L108-L114), parce que Bokhua trace parfois la grille avant de dessiner, quand le signe est simple. L'œil n'est donc pas toujours premier, il est dernier juge.
 
-**Xavier** : je la garde parce que…
+**Xavier** : je la garde parce que la vérification est très importante mais elle doit être subordonnée à l'objectif à atteindre : ici, c'est le goût qui valide, soutenu par la grille qui révèle les défauts. Mais l'erreur peut être source de retour fructueux.
