@@ -31,4 +31,4 @@ Pendant tout ce temps, la soif peut venir : vouloir du nouveau, vouloir que cela
 - Appuie : [Se rappeler la résolution](https://github.com/xavxyz/zettelkasten/blob/795e199e6a0c8ff01e85dde36a24f8b88b37ce0e/research/paramita/reponse.md?plain=1#L141-L146), parce que l'agent y tire des desana d'Adam Mizner le geste d'avant l'ouverture, et le « See, know, let go » qui l'accompagne.
 - Nuance : [Les signes précoces](https://github.com/xavxyz/zettelkasten/blob/8a2f68ea8c61eb490e6958f4b00c148edefa9e96/research/illich-convivialite/reponse.md?plain=1#L69-L80), parce qu'à partir d'Illich, l'agent y décrit une recherche qui en appelle une autre sans projet qui la demande. Le goût de la profondeur peut y mener.
 
-**Xavier** : je la garde parce que…
+**Xavier** : je la garde parce que « 忘情筆墨之間，和調心手之用 », je viens d'en faire l'expérience […], j'ai préparé le cadre du texte complet.
