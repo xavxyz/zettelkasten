@@ -27,7 +27,10 @@ function uncommitted() {
   const dir = mkdtempSync(join(tmpdir(), 'zk-index-')), env = { GIT_INDEX_FILE: join(dir, 'index') };
   try {
     git(['read-tree', 'HEAD'], env);
-    git(['add', '-A', '--', ...folders.map(f => `:(glob)${f}/**`)], env);
+    const filled = folders.map(f => `:(glob)${f}/**`)
+      .filter(spec => git(['ls-files', '--cached', '--others', '--exclude-standard', '--', spec], env));
+    if (!filled.length) return [];
+    git(['add', '-A', '--', ...filled], env);
     return moves(git(['diff', '--cached', '-M', '--name-status', 'HEAD', '--', ...folders], env));
   } finally { rmSync(dir, { recursive: true, force: true }); }
 }
